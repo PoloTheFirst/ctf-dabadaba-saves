@@ -1,46 +1,78 @@
 # ctf-dabadaba-saves
 
-Archive of CTF challenge material and write-ups, published by
-[CTF Archive Bot](https://github.com/PoloTheFirst/ctf-archive-bot).
+An archive of CTF challenge material and write-ups, kept so a competition can still be
+studied after its site goes away.
 
-## What lives here
+## How it is organised
+
+One **branch per competition**; `main` describes the archive itself. Inside a competition
+branch:
 
 | Path | Contents |
 | --- | --- |
-| `index.json` (per branch) | the machine-readable index of one competition |
-| `<category>/<challenge>/` | challenge prompt, handouts and the collected thread transcript |
+| `index.json` | the machine-readable index of the competition: categories, challenges, file counts, sizes, checksums and links to the large attachments |
+| `<category>/<challenge>/README.md` | the challenge prompt, exactly as the event published it, plus an appendix listing any large attachment |
+| `<category>/<challenge>/` | the handouts that fit in git, beside the prompt |
 | `writeups/writeup-<id>/` | a write-up body as Markdown plus its manifest |
-| `flags.json` (per challenge) | a keyed digest proving a solve; never the plaintext flag |
+| `flags.json` | a keyed digest proving a solve was submitted; never a plaintext flag |
 | `assets/` | the repository mark |
 
-One git branch per competition keeps each event readable on its own, so `main`
-stays the description of the archive and `4-bi0sCTF` holds that event.
+A competition branch is named after the event, for example `4-bi0sCTF`, and one challenge
+inside it reads `4-bi0sCTF/dfir/Fl_t/`.
+
+## How to download
+
+There are three paths, and which one you want depends on the size of what you are after.
+
+**1. Browse.** Open a competition branch, then a category, then a challenge. The prompt is
+rendered for you, and the handouts sit in the same folder: open a file, then use *Download*
+on the file view. Nothing to install.
+
+**2. Clone the text.** Every file stored in git can be cloned as usual:
+
+```
+git clone --branch 4-bi0sCTF --depth 1 https://github.com/PoloTheFirst/ctf-dabadaba-saves.git
+```
+
+**3. Large attachments live in Releases.** GitHub blocks a file above 100 MiB inside a git
+repository, so a heavy handout — a disk image, a big archive — is attached to a release
+instead. Open the **Releases** tab, choose the release named after the competition
+(`handouts-<competition>`), and download the file you need. Those files are kept permanently,
+download with a normal browser download (resumable), and need no account. The same link is
+written in the appendix of the challenge `README.md` and in `index.json`, with its size and
+checksum.
+
+### Verify what you downloaded
+
+```
+sha256sum <file>
+```
+
+Compare the result with the `sha256` recorded for that file in the challenge appendix or in
+`index.json`. If they differ, the download was truncated — fetch it again from the release.
 
 ## Status
 
-This repository is being prepared. Packages are currently delivered as
-expiring presigned links from object storage; publishing the same packages as
-GitHub Releases, and writing accepted write-ups here automatically, are
-designed but not shipped yet. See `docs/maintainers/DELIVERY_PLAN.md` in the
-bot repository for the plan.
+Branches appear one competition at a time as material is archived. The layout above is the
+contract: a path means the same thing in every branch.
 
 ## Licensing, and what this archive does not own
 
-* The index, the manifests, the directory layout and this README are released
-  under **CC0 1.0** (`LICENSE`), so anyone may reuse them.
+* The index, the manifests, the directory layout and this README are released under **CC0 1.0**
+  (`LICENSE`), so anyone may reuse them.
 * Any script in this repository is **MIT** (`LICENSE-CODE`).
-* Mirrored challenge material — prompts, handouts, attachments — belongs to the
-  CTF organisers and stays under their terms. It is included verbatim so the
-  event can still be studied after the original site goes away.
-* A write-up remains the copyright of the player who wrote it and is published
-  here with their permission.
-* The repository mark in `assets/` is third-party game art used as a project
-  mark, not licensed by this project.
+* Mirrored challenge material — prompts, handouts, attachments — belongs to the CTF organisers
+  and stays under their terms. It is included verbatim so the event can still be studied after
+  the original site goes away. The only addition to a mirrored file is the delimited
+  large-attachment appendix described above.
+* A write-up remains the copyright of the player who wrote it and is published here with their
+  permission.
+* The repository mark in `assets/` is third-party game art used as a project mark, not licensed
+  by this project.
 
 See `NOTICE` for the boundary and for the removal policy.
 
 ## Removal
 
-An organiser or an author may ask for a challenge or a write-up to be
-withdrawn. Open an issue or contact the owner, and the material is removed
-from the branch and from later packages.
+An organiser or an author may ask for a challenge or a write-up to be withdrawn. Open an issue
+or contact the owner, and the material is removed from the branch and from later releases.

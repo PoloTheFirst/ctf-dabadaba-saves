@@ -1,6 +1,6 @@
 # Atelier Cockpit status
 
-This repository holds archived CTF material and write-ups published by CTF Archive Bot, one branch per competition. At a milestone or handoff, run `atelierctl project sync --repo "$PWD" --status 'Short verified status'`. If the CLI is unavailable, commit one factual line in `docs/ATELIER_STATUS.md`. Keep credentials out of status text, and never commit a plaintext flag or a presigned URL.
+This repository holds archived CTF material and write-ups, one branch per competition. At a milestone or handoff, run `atelierctl project sync --repo "$PWD" --status 'Short verified status'`. If the CLI is unavailable, commit one factual line in `docs/ATELIER_STATUS.md`. Keep credentials out of status text, and never commit a plaintext flag or a presigned URL.
 
 ## Verify
 

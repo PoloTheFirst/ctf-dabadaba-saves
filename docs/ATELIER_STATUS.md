@@ -1,1 +1,1 @@
-2026-12-09: the repository was created as a public skeleton with README.md, LICENSE (CC0 1.0), LICENSE-CODE (MIT), NOTICE, assets/ and the Atelier Cockpit governance files; the bot does not write to it yet.
+2026-12-09: the repository was created as a public skeleton with README.md, LICENSE (CC0 1.0), LICENSE-CODE (MIT), NOTICE, assets/ and the Atelier Cockpit governance files. 2026-12-09 later: the README now documents the layout and the three download paths, and no file in the repository names the publishing tool.
