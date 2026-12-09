@@ -1,7 +1,32 @@
 {
-  "assets": [],
+  "assets": [
+    {
+      "asset_id": 854594370,
+      "name": "android__Blinds__attachments.tar.gz",
+      "path": "android/Blinds/attachments.tar.gz",
+      "sha256": "415c6036bb985816694a9cd527de5bf917da35098c674a14566c06cdbd99857e",
+      "size": 48622783,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-4-bi0sCTF/android__Blinds__attachments.tar.gz"
+    },
+    {
+      "asset_id": 854595116,
+      "name": "dfir__Fl_t__attachments.tar.gz",
+      "path": "dfir/Fl_t/attachments.tar.gz",
+      "sha256": "431f711b2acfa025bf8edc1cf1b4e2f9ab9f3805c609b0c153afedf0d87f9613",
+      "size": 511715253,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-4-bi0sCTF/dfir__Fl_t__attachments.tar.gz"
+    },
+    {
+      "asset_id": 854602938,
+      "name": "hardware__Last_Voyage__attachments.tar.gz",
+      "path": "hardware/Last_Voyage/attachments.tar.gz",
+      "sha256": "6d5a62cc3338f1011d1300971f158e333e300bd75f6d75120c3d7156d1f1eec9",
+      "size": 162330489,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-4-bi0sCTF/hardware__Last_Voyage__attachments.tar.gz"
+    }
+  ],
   "branch": "4-bi0sCTF",
-  "bytes": 36273087,
+  "bytes": 77928145,
   "categories": [
     "android",
     "blockchain",
@@ -91,9 +116,9 @@
       "files": 2
     },
     {
-      "bytes": 469,
+      "bytes": 41655527,
       "challenge": "pwn/BitofDAT",
-      "files": 1
+      "files": 2
     },
     {
       "bytes": 375759,
@@ -138,9 +163,9 @@
   ],
   "challenges": 24,
   "competition": "4-bi0sCTF26",
-  "files": 39,
+  "files": 40,
   "publishedAt": "2026-12-09T08:27:46Z",
   "skipped": [],
-  "wave": 2,
+  "wave": 3,
   "written_by": "handout-publisher 1.7.0"
 }
