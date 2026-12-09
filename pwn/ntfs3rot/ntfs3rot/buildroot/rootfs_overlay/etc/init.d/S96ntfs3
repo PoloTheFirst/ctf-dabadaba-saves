@@ -1,0 +1,18 @@
+#!/bin/sh
+
+case "$1" in
+    start)
+        mkdir -p /mnt/ntfs
+
+        mount -t ntfs3 \
+            -o rw,sparse,uid=1000,gid=1000,umask=022,suid,exec,nodev \
+            /dev/vdd /mnt/ntfs || {
+                echo "Failed to mount NTFS3 challenge volume" >&2
+                poweroff -f
+            }
+        ;;
+
+    stop)
+        umount /mnt/ntfs 2>/dev/null || true
+        ;;
+esac

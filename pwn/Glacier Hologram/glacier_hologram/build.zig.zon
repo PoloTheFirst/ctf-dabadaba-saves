@@ -1,0 +1,21 @@
+.{
+    .name = .glacier_hologram,
+    .fingerprint = 0xe2c921b6b718f131,
+    .version = "1.0.0",
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .mr_gpu = .{
+            .url = "git+https://codeberg.org/Games-by-Mason/mr_gpu#5318e73a2a6cb241148729d2ff9873ea50dcdf3c",
+            .hash = "mr_gpu-0.4.0-E5VhUlh5BQAE45bUy-bBz3xG-X0sjhbN9CFSVC7p43MC",
+        },
+        .zignal = .{
+            .url = "git+https://github.com/arrufat/zignal.git#82b2699359a12de344d2c317bdf4b5a4ba09e2c8",
+            .hash = "zignal-0.12.0-dev-OrZ3s3GtKgApnb3LmKEEyqbF7GT0MbTZGPzj89kM7xkH",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

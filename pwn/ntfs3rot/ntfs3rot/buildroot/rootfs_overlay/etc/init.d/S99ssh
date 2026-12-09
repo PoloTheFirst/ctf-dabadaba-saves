@@ -1,0 +1,13 @@
+#!/bin/sh
+
+case "$1" in
+    start)
+        dd if=/dev/vdb bs=512 count=1 2>/dev/null |
+            tr -d '\000' > /home/user/.ssh/authorized_keys ||
+            poweroff -f
+
+        chown user:user /home/user/.ssh/authorized_keys
+        chmod 0600 /home/user/.ssh/authorized_keys
+        chmod 0600 /dev/vdb
+        ;;
+esac

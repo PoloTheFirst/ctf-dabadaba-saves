@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBITAL PRIVACY SCREWER // GLOBAL TARGET ACQUISITION SYSTEM</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header class="system-header">
+        <div class="header-left">
+            <span class="classification-tag">RESTRICTED // OPERATIONAL USE ONLY</span>
+            <div class="system-titles">
+                <h1 class="system-name">ORBITAL PRIVACY SCREWER</h1>
+                <span class="system-sub">GLOBAL TARGET ACQUISITION SYSTEM</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="system-slogan">"NO SIGNAL LOST. NO TARGET FORGOTTEN."</div>
+            <div class="narrative-subtitle">"You better hide well. And you better do it fast."</div>
+        </div>
+        <div class="header-right">
+            <div class="telemetry-item">
+                <span class="t-label">SURVEILLANCE NET</span>
+                <span class="t-val status-online"><span class="status-dot"></span>ONLINE</span>
+            </div>
+            <div class="telemetry-item">
+                <span class="t-label">CONSTELLATION</span>
+                <span class="t-val">4/4 LOCK</span>
+            </div>
+            <div class="telemetry-item">
+                <span class="t-label">SYSTEM UTC</span>
+                <span class="t-val mono" id="systemUtcClock">00:00:00.000 UTC</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        <section class="dash-col col-left">
+            <div class="dash-panel">
+                <div class="panel-header">
+                    <h2>SURVEILLANCE STATUS</h2>
+                    <span class="panel-badge">SEC-7E</span>
+                </div>
+                <div class="panel-body">
+                    <div class="key-value-list">
+                        <div class="kv-row">
+                            <span class="kv-key">Coverage Status</span>
+                            <span class="kv-val status-online">94.8% NOMINAL</span>
+                        </div>
+                        <div class="kv-row">
+                            <span class="kv-key">Signal Availability</span>
+                            <span class="kv-val mono">CONSTANT CARRIER</span>
+                        </div>
+                        <div class="kv-row">
+                            <span class="kv-key">Active Search Sector</span>
+                            <span class="kv-val mono highlight">SECTOR 7-ECHO // SUB-GRID 14</span>
+                        </div>
+                        <div class="kv-row">
+                            <span class="kv-key">Operational Phase</span>
+                            <span class="kv-val">CONTINUOUS SWEEP</span>
+                        </div>
+                        <div class="kv-row">
+                            <span class="kv-key">Telemetry Reference</span>
+                            <span class="kv-val mono">LAT 58°14'22"N LON 017°39'44"W</span>
+                        </div>
+                        <div class="kv-row">
+                            <span class="kv-key">Downlink Margin</span>
+                            <span class="kv-val mono">+14.2 dB (LOCK)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dash-panel mt-panel">
+                <div class="panel-header">
+                    <h2>ORBITAL ASSETS</h2>
+                    <span class="panel-badge">LEO / MEO</span>
+                </div>
+                <div class="panel-body">
+                    <div class="asset-list">
+                        <div class="asset-card active">
+                            <div class="asset-top">
+                                <span class="asset-id mono">ORB-01</span>
+                                <span class="asset-state state-active">ACTIVE</span>
+                            </div>
+                            <div class="asset-meta">
+                                <span>LEO-REC-4A</span>
+                                <span>540 km // 97.4° INC</span>
+                                <span>KU-BAND SAR</span>
+                            </div>
+                        </div>
+
+                        <div class="asset-card standby">
+                            <div class="asset-top">
+                                <span class="asset-id mono">ORB-02</span>
+                                <span class="asset-state state-standby">STANDBY</span>
+                            </div>
+                            <div class="asset-meta">
+                                <span>LEO-REC-4B</span>
+                                <span>538 km // 97.4° INC</span>
+                                <span>SWIR OPTICAL</span>
+                            </div>
+                        </div>
+
+                        <div class="asset-card repos">
+                            <div class="asset-top">
+                                <span class="asset-id mono">ORB-03</span>
+                                <span class="asset-state state-repos">REPOSITIONING</span>
+                            </div>
+                            <div class="asset-meta">
+                                <span>MEO-SIG-1</span>
+                                <span>2,100 km // ΔV PHASE II</span>
+                                <span>SIGINT ARRAY</span>
+                            </div>
+                        </div>
+
+                        <div class="asset-card active">
+                            <div class="asset-top">
+                                <span class="asset-id mono">ORB-04</span>
+                                <span class="asset-state state-active">ACTIVE</span>
+                            </div>
+                            <div class="asset-meta">
+                                <span>LEO-REC-4C</span>
+                                <span>542 km // 97.4° INC</span>
+                                <span>CONCURRENT OVERLAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dash-col col-center">
+            <div class="dash-panel map-panel">
+                <div class="panel-header">
+                    <h2>GLOBAL RECONNAISSANCE THEATRE // PERSISTENT VECTOR</h2>
+                    <div class="map-controls-info mono">
+                        <span>FOV: 34°</span>
+                        <span>AZ: 142.6°</span>
+                        <span>EL: 41.2°</span>
+                    </div>
+                </div>
+                <div class="map-canvas-container">
+                    <canvas id="reconMapCanvas" width="760" height="390"></canvas>
+                    <div class="map-overlay-crosshair"></div>
+                    <div class="map-reticle-info">
+                        <span class="mono">TARGET FIX: 58°14'22"N 017°39'44"W</span>
+                        <span class="mono">RANGE: 612.4 KM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dash-panel mt-panel progress-panel">
+                <div class="panel-header">
+                    <h2>ORBITAL ACQUISITION SEQUENCE</h2>
+                    <span class="carrier-tag" id="carrierStatus">CARRIER: IDLE</span>
+                </div>
+                <div class="panel-body">
+                    <div class="sequence-status-row">
+                        <span class="phase-label" id="acquisitionPhaseText">Standby for target intelligence ingestion...</span>
+                        <span class="sequence-timing mono" id="sequenceTimingDisplay">0.000 s / 7.936 s</span>
+                    </div>
+
+                    <div class="progress-track-wrapper">
+                        <div class="progress-track" id="progressTrack">
+                            <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                            <div class="progress-scanhead" id="progressScanhead" style="left: 0%;"></div>
+                        </div>
+                        <div class="track-scale mono">
+                            <span>0%</span>
+                            <span>25%</span>
+                            <span>50%</span>
+                            <span>75%</span>
+                            <span>100%</span>
+                        </div>
+                    </div>
+
+                    <div class="abort-banner" id="abortBanner" style="display: none;">
+                        <span class="abort-icon">▲</span>
+                        <div class="abort-text">
+                            <strong>PREVIOUS ACQUISITION CYCLE INCOMPLETE. OPERATION ABORTED.</strong>
+                            <span>REINITIALIZING SURVEILLANCE NETWORK...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dash-col col-right">
+            <div class="dash-panel">
+                <div class="panel-header">
+                    <h2>TARGET INTELLIGENCE SUBMISSION</h2>
+                    <span class="panel-badge">INGEST</span>
+                </div>
+                <div class="panel-body">
+                    <p class="panel-desc">
+                        Submit available identification data or a search parameter to initiate a new acquisition cycle.
+                    </p>
+                    <form id="intelForm" class="intel-form" onsubmit="return false;">
+                        <div class="input-group">
+                            <input 
+                                type="text" 
+                                id="targetInput" 
+                                class="mono-input" 
+                                placeholder="Enter target identifier or intelligence reference..."
+                                autocomplete="off"
+                                spellcheck="false"
+                                maxlength="128"
+                            />
+                        </div>
+                        <div class="button-row">
+                            <button type="submit" id="initiateBtn" class="btn-primary">
+                                INITIATE ACQUISITION
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="diagnostic-result" id="diagnosticContainer" style="display: none;">
+                        <div class="diag-header mono">DIAGNOSTIC TELEMETRY RESPONSE</div>
+                        <div class="diag-body">
+                            <div class="diag-row">
+                                <span class="d-key">STATUS</span>
+                                <span class="d-val status-online" id="diagStatus">-</span>
+                            </div>
+                            <div class="diag-row">
+                                <span class="d-key">REFERENCE</span>
+                                <span class="d-val mono highlight" id="diagReference">-</span>
+                            </div>
+                            <div class="diag-row">
+                                <span class="d-key">SECTOR REF</span>
+                                <span class="d-val mono" id="diagSector">-</span>
+                            </div>
+                            <div class="diag-row">
+                                <span class="d-key">VARIANCE</span>
+                                <span class="d-val mono" id="diagVariance">-</span>
+                            </div>
+                            <div class="diag-row full-msg">
+                                <span class="d-key">OUTPUT</span>
+                                <span class="d-val mono" id="diagOutput">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dash-panel mt-panel log-panel">
+                <div class="panel-header">
+                    <h2>OPERATIONAL ACTIVITY LOG</h2>
+                    <span class="panel-badge mono">TTY-01</span>
+                </div>
+                <div class="panel-body">
+                    <div class="terminal-log" id="terminalLog"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/map.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

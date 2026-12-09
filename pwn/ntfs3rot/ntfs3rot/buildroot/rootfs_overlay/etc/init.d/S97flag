@@ -1,0 +1,14 @@
+#!/bin/sh
+
+case "$1" in
+    start)
+        umask 077
+
+        dd if=/dev/vdc bs=512 count=1 2>/dev/null |
+            tr -d '\000' > /flag.txt || poweroff -f
+
+        chown 0:0 /flag.txt
+        chmod 0400 /flag.txt
+        chmod 0600 /dev/vdc
+        ;;
+esac

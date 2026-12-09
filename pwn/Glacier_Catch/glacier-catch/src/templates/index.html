@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1e30">
+  <title>Glacier Arcade · CHIP-8</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #081625;
+      color: #ecfaff;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { min-height: 100vh; margin: 0; overflow-x: hidden; }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(ellipse 65% 48% at 77% -5%, #3a7f9680, transparent 75%),
+        radial-gradient(ellipse 55% 38% at -8% 70%, #1e5b7580, transparent 80%),
+        linear-gradient(155deg, #102b3f 0%, #091b2d 45%, #06111e 100%);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .42;
+      background-image:
+        radial-gradient(circle at 10% 18%, #e8fbff 1px, transparent 1.5px),
+        radial-gradient(circle at 66% 14%, #e8fbff 1px, transparent 1.5px),
+        radial-gradient(circle at 89% 72%, #e8fbff 1px, transparent 1.5px);
+      background-size: 219px 193px, 311px 259px, 377px 317px;
+    }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { opacity: .5; cursor: wait; }
+    button:focus-visible, .file-pick:focus-within, #screen:focus-visible {
+      outline: 3px solid #d0f8ff;
+      outline-offset: 4px;
+    }
+    .page { width: min(100% - 40px, 1060px); margin: 0 auto; padding: 28px 0 64px; }
+    .masthead, .brand, .mast-actions, .player-head, .player-foot, .upload-panel, .upload-actions {
+      display: flex;
+      align-items: center;
+    }
+    .masthead { justify-content: space-between; gap: 24px; }
+    .brand { gap: 12px; color: #d8f7ff; }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid #a7e7f888;
+      border-radius: 12px;
+      background: #b0eff21a;
+      box-shadow: inset 0 1px #ffffff33;
+    }
+    .brand-mark svg { width: 24px; height: 24px; stroke: #bceef8; }
+    .brand-name { font-size: .83rem; font-weight: 800; letter-spacing: .21em; }
+    .brand-name span { color: #8eb7c8; font-weight: 500; }
+    .mast-actions { gap: 12px; }
+    .edition { color: #a3c9d5; font-size: .73rem; font-weight: 700; letter-spacing: .18em; }
+    .help-button {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid #b2e6f64d;
+      border-radius: 50%;
+      background: #dcfaff12;
+      color: #e7faff;
+      font-size: 1.12rem;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
+    }
+    .help-button:hover { background: #dcfaff2c; transform: translateY(-2px); }
+    .hero { padding: 60px 0 32px; }
+    .overline { color: #93ddeb; font-size: .71rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      line-height: .99;
+      font-weight: 750;
+      letter-spacing: -.075em;
+    }
+    .hero h1 span { color: #a9e7f1; }
+    .player {
+      overflow: hidden;
+      padding: 25px;
+      border: 1px solid #b9ecf244;
+      border-radius: 25px;
+      background: linear-gradient(145deg, #d7f8ff16, #7ebcd409 50%, #bedfec0d);
+      box-shadow: 0 20px 90px #010c1aa6, inset 0 1px #ffffff26;
+      backdrop-filter: blur(14px);
+    }
+    .player-head { justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+    .player-head h2 { margin: 6px 0 0; font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -.04em; }
+    .game-kind {
+      padding: 8px 12px;
+      border: 1px solid #a6d8e64d;
+      border-radius: 999px;
+      color: #b9e3ed;
+      background: #bdeeff10;
+      font-size: .71rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .screen-shell {
+      padding: 10px;
+      border: 1px solid #b7e8f285;
+      border-radius: 17px;
+      background: linear-gradient(125deg, #a5dfe36b, #1a506861 50%, #d7f9ff75);
+      box-shadow: 0 15px 40px #000a18aa, inset 0 1px #ffffff55;
+    }
+    #screen {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 1;
+      overflow: hidden;
+      border: 1px solid #8ed6e741;
+      border-radius: 9px;
+      background: radial-gradient(ellipse at 50% 100%, #11334b, transparent 67%), #03101c;
+      cursor: pointer;
+    }
+    #screen img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+    .screen-placeholder {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: #8cbcc8;
+      font-size: .82rem;
+      letter-spacing: .1em;
+      text-align: center;
+    }
+    .player-foot { justify-content: space-between; gap: 18px; margin-top: 22px; }
+    .state { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+    .state-dot { flex: none; width: 9px; height: 9px; margin-top: 6px; border-radius: 50%; background: #68e6d5; box-shadow: 0 0 0 4px #68e6d51c, 0 0 20px #68e6d57f; }
+    .state-dot.off { background: #98aab6; box-shadow: 0 0 0 4px #98aab61c; }
+    .state p { margin: 0; color: #c4dce5; font-size: .86rem; line-height: 1.45; }
+    .state small { display: block; color: #7fa5b2; font-size: .67rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .primary, .secondary, .file-pick {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: .84rem;
+      font-weight: 750;
+      white-space: nowrap;
+      transition: background .2s, transform .2s, border-color .2s;
+    }
+    .primary { border: 1px solid #c3f6ff; background: #b8eef7; color: #103041; }
+    .primary:hover:not(:disabled) { background: #e3fbff; transform: translateY(-2px); }
+    .secondary, .file-pick { border: 1px solid #a9d9e265; background: #d4f8ff0d; color: #e2f6fa; }
+    .secondary:hover:not(:disabled), .file-pick:hover { border-color: #bfeefa; background: #d4f8ff20; transform: translateY(-2px); }
+    .upload-panel {
+      justify-content: space-between;
+      gap: 28px;
+      margin-top: 17px;
+      padding: 22px 25px;
+      border: 1px solid #b9ecf22e;
+      border-radius: 18px;
+      background: #c6eaf509;
+    }
+    .upload-panel h3 { margin: 4px 0 5px; font-size: 1rem; }
+    .upload-panel p { margin: 0; color: #9dbcc8; font-size: .83rem; line-height: 1.5; }
+    .upload-actions { flex-wrap: wrap; justify-content: flex-end; gap: 9px; }
+    #rom { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    #selected-file { max-width: 180px; overflow: hidden; color: #b9d8e1; font-size: .8rem; text-overflow: ellipsis; white-space: nowrap; }
+    .footer { margin-top: 26px; color: #789baa; font-size: .73rem; letter-spacing: .04em; text-align: center; }
+    dialog {
+      width: min(100% - 32px, 460px);
+      padding: 27px;
+      border: 1px solid #b9edf180;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #183b4e, #0c2335);
+      color: #eafaff;
+      box-shadow: 0 30px 100px #000b18;
+    }
+    dialog::backdrop { background: #010b17b8; backdrop-filter: blur(5px); }
+    .dialog-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+    dialog h2 { margin: 7px 0 10px; font-size: 1.65rem; letter-spacing: -.04em; }
+    dialog p { color: #adcbd5; line-height: 1.55; }
+    .close-button { width: 32px; height: 32px; border: 1px solid #b2e6f64d; border-radius: 50%; background: #ffffff10; color: #eafaff; font-size: 1.2rem; }
+    .key-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 285px; margin: 22px 0; }
+    kbd { display: grid; place-items: center; height: 42px; border: 1px solid #adddeb6b; border-radius: 8px; background: #d8faff12; color: #e9fbff; font: 700 .9rem ui-monospace, monospace; box-shadow: inset 0 1px #ffffff22; }
+    .dialog-note { margin-bottom: 0; font-size: .84rem; }
+    @media (max-width: 620px) {
+      .page { width: min(100% - 24px, 1060px); padding-top: 18px; }
+      .edition { display: none; }
+      .hero { padding: 52px 8px 28px; }
+      .player { padding: 14px; border-radius: 18px; }
+      .player-head { padding: 4px; }
+      .screen-shell { padding: 6px; border-radius: 12px; }
+      .player-foot, .upload-panel { align-items: stretch; flex-direction: column; }
+      .player-foot { margin-top: 18px; }
+      .upload-panel { gap: 18px; padding: 20px; }
+      .upload-actions { justify-content: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="brand" aria-label="Glacier Arcade">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3M3.3 7l4 .5-.5 4M20.7 17l-4-.5.5-4M3.3 17l3.5-4.5.5 4M20.7 7l-3.5 4.5-.5-4"/>
+          </svg>
+        </span>
+        <span class="brand-name">GLACIER <span>/ ARCADE</span></span>
+      </div>
+      <div class="mast-actions">
+        <span class="edition">CHIP-8 PLAYGROUND</span>
+        <button id="help-button" class="help-button" type="button" aria-label="Keyboard controls" title="Keyboard controls">?</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">The glacier<br><span>is yours to play.</span></h1>
+    </section>
+
+    <section class="player" aria-labelledby="game-title">
+      <div class="player-head">
+        <div>
+          <div class="overline">Now playing</div>
+          <h2 id="game-title">Glacier Catch</h2>
+        </div>
+        <span id="game-kind" class="game-kind">Built-in game</span>
+      </div>
+      <div class="screen-shell">
+        <div id="screen" tabindex="0" role="application" aria-label="CHIP-8 game display">
+          <span id="screen-placeholder" class="screen-placeholder">Warming up the pixels…</span>
+          <img id="video" alt="Live CHIP-8 game display" hidden>
+        </div>
+      </div>
+      <div class="player-foot">
+        <div class="state">
+          <span id="state-dot" class="state-dot off" aria-hidden="true"></span>
+          <p><small id="state-label">Connecting</small><span id="status" role="status">Starting Glacier Catch…</span></p>
+        </div>
+        <button id="default-button" class="secondary" type="button">Restart Glacier Catch</button>
+      </div>
+    </section>
+
+    <section class="upload-panel" aria-labelledby="upload-title">
+      <div>
+        <div class="overline">Make it your own</div>
+        <h3 id="upload-title">Bring a ROM to the ice</h3>
+        <p>Choose a CHIP-8 ROM file to play it here.</p>
+      </div>
+      <form id="start-form" class="upload-actions">
+        <label class="file-pick" for="rom">Choose ROM
+          <input id="rom" name="rom" type="file" accept=".ch8,.c8,.rom,application/octet-stream" aria-label="ROM file" required>
+        </label>
+        <span id="selected-file" hidden></span>
+        <button id="start-button" class="primary" type="submit" disabled>Play ROM</button>
+      </form>
+    </section>
+    <p class="footer">64 × 32 pixels · one little world at a time</p>
+  </main>
+
+  <dialog id="controls-dialog" aria-labelledby="controls-title">
+    <div class="dialog-head">
+      <div><div class="overline">How to play</div><h2 id="controls-title">Keyboard controls</h2></div>
+      <button id="close-help" class="close-button" type="button" aria-label="Close controls">×</button>
+    </div>
+    <p>Click the game display, then use your keyboard. In Glacier Catch, use <strong>A</strong> and <strong>D</strong> to move the sled.</p>
+    <div class="key-grid" aria-label="CHIP-8 keyboard layout">
+      <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd>
+      <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd>
+      <kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd>F</kbd>
+      <kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd>
+    </div>
+    <p class="dialog-note">Your ROM uses this same keyboard layout.</p>
+  </dialog>
+
+  <script>
+    const form = document.querySelector('#start-form');
+    const rom = document.querySelector('#rom');
+    const startButton = document.querySelector('#start-button');
+    const defaultButton = document.querySelector('#default-button');
+    const selectedFile = document.querySelector('#selected-file');
+    const screen = document.querySelector('#screen');
+    const placeholder = document.querySelector('#screen-placeholder');
+    const video = document.querySelector('#video');
+    const status = document.querySelector('#status');
+    const stateLabel = document.querySelector('#state-label');
+    const stateDot = document.querySelector('#state-dot');
+    const gameTitle = document.querySelector('#game-title');
+    const gameKind = document.querySelector('#game-kind');
+    const helpButton = document.querySelector('#help-button');
+    const controlsDialog = document.querySelector('#controls-dialog');
+    const closeHelp = document.querySelector('#close-help');
+    const defaultTitle = document.title;
+    const keys = new Set('1234qwerasdfzxcv');
+    const held = new Set();
+    let playing = false;
+    let activeGame = null;
+    let busy = false;
+    let keyQueue = Promise.resolve();
+
+    function showSession(session, refresh = false) {
+      const running = Boolean(session.running);
+      const game = session.game || null;
+      const changed = running !== playing || game !== activeGame;
+      playing = running;
+      activeGame = game;
+      document.title = running && session.title ? session.title : defaultTitle;
+      gameTitle.textContent = game || 'Glacier Catch';
+      gameKind.textContent = game === 'Custom ROM' ? 'Your ROM' : 'Built-in game';
+      stateLabel.textContent = running ? 'Live from the glacier' : 'Paused';
+      stateDot.classList.toggle('off', !running);
+      status.textContent = running ? 'Click the display to play.' : 'The game has stopped. Restart Glacier Catch to play.';
+      placeholder.hidden = running;
+      placeholder.textContent = running ? '' : 'The glacier is quiet.';
+      video.hidden = !running;
+      if (running && (changed || refresh)) video.src = '/stream?t=' + Date.now();
+      if (!running) video.removeAttribute('src');
+    }
+
+    function sendKey(key, pressed) {
+      keyQueue = keyQueue.then(() => fetch('/api/keys', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ events: [{ key, pressed }] }),
+      })).catch(() => {});
+    }
+
+    function releaseKeys() {
+      for (const key of held) sendKey(key, false);
+      held.clear();
+    }
+
+    async function switchGame(url, body) {
+      if (busy) return;
+      busy = true;
+      releaseKeys();
+      await keyQueue;
+      startButton.disabled = true;
+      defaultButton.disabled = true;
+      stateLabel.textContent = 'Starting';
+      status.textContent = 'Bringing the game to life…';
+      try {
+        const response = await fetch(url, { method: 'POST', body });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Could not start the game.');
+        showSession(result, true);
+        screen.focus();
+      } catch (error) {
+        try {
+          const response = await fetch('/api/status');
+          showSession(await response.json());
+        } catch (_) {
+          showSession({ running: false, game: null });
+        }
+        status.textContent = error.message;
+      } finally {
+        busy = false;
+        defaultButton.disabled = false;
+        startButton.disabled = !rom.files.length;
+      }
+    }
+
+    rom.addEventListener('change', () => {
+      selectedFile.hidden = !rom.files.length;
+      selectedFile.textContent = rom.files.length ? rom.files[0].name : '';
+      startButton.disabled = busy || !rom.files.length;
+    });
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!rom.files.length) return;
+      const body = new FormData();
+      body.append('rom', rom.files[0]);
+      switchGame('/api/start', body);
+    });
+    defaultButton.addEventListener('click', () => switchGame('/api/default'));
+    helpButton.addEventListener('click', () => {
+      releaseKeys();
+      controlsDialog.showModal();
+    });
+    closeHelp.addEventListener('click', () => controlsDialog.close());
+    controlsDialog.addEventListener('close', () => {
+      if (playing) screen.focus();
+    });
+    screen.addEventListener('click', () => screen.focus());
+    window.addEventListener('keydown', (event) => {
+      const key = event.key.toLowerCase();
+      if (!playing || controlsDialog.open || document.activeElement !== screen || !keys.has(key)) return;
+      event.preventDefault();
+      if (!held.has(key)) {
+        held.add(key);
+        sendKey(key, true);
+      }
+    });
+    window.addEventListener('keyup', (event) => {
+      const key = event.key.toLowerCase();
+      if (!held.has(key)) return;
+      event.preventDefault();
+      held.delete(key);
+      sendKey(key, false);
+    });
+    window.addEventListener('blur', releaseKeys);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) releaseKeys();
+    });
+
+    fetch('/api/status')
+      .then(response => response.json())
+      .then(result => result.running ? showSession(result) : switchGame('/api/default'))
+      .catch(() => { status.textContent = 'Could not connect to the glacier.'; });
+    setInterval(async () => {
+      if (busy) return;
+      try {
+        const response = await fetch('/api/status');
+        const result = await response.json();
+        showSession(result);
+      } catch (_) {}
+    }, 3000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+{
+  "assets": [],
+  "branch": "3-glacierctf",
+  "bytes": 204557236,
+  "categories": [
+    "crypto",
+    "misc",
+    "osint",
+    "pwn",
+    "rev",
+    "web"
+  ],
+  "challenge_files": [
+    {
+      "bytes": 6798,
+      "challenge": "crypto/Cold_Echo",
+      "files": 5
+    },
+    {
+      "bytes": 11996,
+      "challenge": "crypto/CSI-HASH",
+      "files": 9
+    },
+    {
+      "bytes": 237358,
+      "challenge": "crypto/Decipher_Stage_1",
+      "files": 8
+    },
+    {
+      "bytes": 237445,
+      "challenge": "crypto/Decipher_Stage_2",
+      "files": 8
+    },
+    {
+      "bytes": 18751,
+      "challenge": "crypto/El_Cl\u00e1sico",
+      "files": 10
+    },
+    {
+      "bytes": 9980,
+      "challenge": "crypto/More_EXP",
+      "files": 9
+    },
+    {
+      "bytes": 36027,
+      "challenge": "crypto/Twisted_Vigenere",
+      "files": 6
+    },
+    {
+      "bytes": 61644,
+      "challenge": "misc/Cold_Storage",
+      "files": 13
+    },
+    {
+      "bytes": 623,
+      "challenge": "misc/Dabas Sound",
+      "files": 1
+    },
+    {
+      "bytes": 934418,
+      "challenge": "misc/Flagpression",
+      "files": 2
+    },
+    {
+      "bytes": 44000593,
+      "challenge": "misc/kleak",
+      "files": 15
+    },
+    {
+      "bytes": 56674,
+      "challenge": "misc/Orbital_Privacy_Screwer",
+      "files": 12
+    },
+    {
+      "bytes": 10125,
+      "challenge": "misc/Sensory_Box",
+      "files": 7
+    },
+    {
+      "bytes": 6120,
+      "challenge": "misc/thin-ice",
+      "files": 7
+    },
+    {
+      "bytes": 4412730,
+      "challenge": "osint/find_me_if_you_can",
+      "files": 6
+    },
+    {
+      "bytes": 244,
+      "challenge": "osint/Flag_on_the_flag",
+      "files": 1
+    },
+    {
+      "bytes": 2319557,
+      "challenge": "pwn/brainrot",
+      "files": 12
+    },
+    {
+      "bytes": 4631,
+      "challenge": "pwn/brainrot-revenge",
+      "files": 6
+    },
+    {
+      "bytes": 11252914,
+      "challenge": "pwn/Glacier Hologram",
+      "files": 15
+    },
+    {
+      "bytes": 9272925,
+      "challenge": "pwn/Glacier_Catch",
+      "files": 12
+    },
+    {
+      "bytes": 41683409,
+      "challenge": "pwn/kdream",
+      "files": 13
+    },
+    {
+      "bytes": 31233651,
+      "challenge": "pwn/ntfs3rot",
+      "files": 23
+    },
+    {
+      "bytes": 56768313,
+      "challenge": "pwn/pocket-calculator",
+      "files": 19
+    },
+    {
+      "bytes": 45927,
+      "challenge": "pwn/printfuck",
+      "files": 10
+    },
+    {
+      "bytes": 1479915,
+      "challenge": "rev/Flagchecker",
+      "files": 4
+    },
+    {
+      "bytes": 214961,
+      "challenge": "rev/Frostgate_License_Manager",
+      "files": 5
+    },
+    {
+      "bytes": 101828,
+      "challenge": "rev/microsoft",
+      "files": 6
+    },
+    {
+      "bytes": 28161,
+      "challenge": "web/Frozen Query",
+      "files": 10
+    },
+    {
+      "bytes": 98057,
+      "challenge": "web/LosVault",
+      "files": 4
+    },
+    {
+      "bytes": 246,
+      "challenge": "web/Proto Prism",
+      "files": 1
+    },
+    {
+      "bytes": 11215,
+      "challenge": "web/Team-Check",
+      "files": 10
+    }
+  ],
+  "challenges": 31,
+  "competition": "3-glacierctf26",
+  "files": 269,
+  "publishedAt": "2026-12-09T08:15:52Z",
+  "skipped": [
+    {
+      "bytes": 36,
+      "path": "crypto/CSI-HASH/csi-hash/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1362,
+      "path": "crypto/Decipher_Stage_1/decipher-1/gen_stage1.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1138,
+      "path": "crypto/Decipher_Stage_1/decipher-1/gen_stage2.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1362,
+      "path": "crypto/Decipher_Stage_2/decipher-1/gen_stage1.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1138,
+      "path": "crypto/Decipher_Stage_2/decipher-1/gen_stage2.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 15,
+      "path": "crypto/El_Cl\u00e1sico/el-clasico/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "crypto/More_EXP/more_power/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1025,
+      "path": "crypto/Twisted_Vigenere/twisted-vigenere/gen.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "misc/Cold_Storage/cold-storage/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "misc/kleak/kleak/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 15054,
+      "path": "misc/Orbital_Privacy_Screwer/orbital-privacy-screwer/src/server.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 41,
+      "path": "misc/Sensory_Box/sensory_box/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 5004,
+      "path": "misc/Sensory_Box/sensory_box/sensory_box.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 21,
+      "path": "misc/thin-ice/thin_ice/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/brainrot-revenge/brainrot-revenge/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 470,
+      "path": "pwn/brainrot-revenge/brainrot-revenge/handout/plant-bd3-flag.sh",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/brainrot/brainrot/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/Glacier Hologram/glacier_hologram/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/Glacier_Catch/glacier-catch/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 0,
+      "path": "pwn/Glacier_Catch/glacier-catch/src/static/.gitkeep",
+      "reason": "noise"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/kdream/kdream/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/ntfs3rot/ntfs3rot/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/pocket-calculator/pocket-calculator/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 6245,
+      "path": "pwn/pocket-calculator/WRITEUP.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "pwn/printfuck/printfuck/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "web/Frozen Query/frozen-query/flag.txt",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1834,
+      "path": "web/Frozen Query/frozen-query/src/backend.py",
+      "reason": "flag"
+    },
+    {
+      "bytes": 36,
+      "path": "web/Team-Check/team-check/flag.txt",
+      "reason": "flag"
+    }
+  ],
+  "wave": 1,
+  "written_by": "ctf-archive-bot-admin-console 1.7.0"
+}
