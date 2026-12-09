@@ -1,0 +1,146 @@
+{
+  "assets": [],
+  "branch": "4-bi0sCTF",
+  "bytes": 36273087,
+  "categories": [
+    "android",
+    "blockchain",
+    "crypto",
+    "dfir",
+    "hardware",
+    "miscellaneous",
+    "pwn",
+    "re",
+    "sanity",
+    "web"
+  ],
+  "challenge_files": [
+    {
+      "bytes": 373,
+      "challenge": "android/Blinds",
+      "files": 1
+    },
+    {
+      "bytes": 25713989,
+      "challenge": "android/Chronos",
+      "files": 2
+    },
+    {
+      "bytes": 3902,
+      "challenge": "blockchain/Clash_Bandit",
+      "files": 2
+    },
+    {
+      "bytes": 4362,
+      "challenge": "crypto/Board_of_Directors",
+      "files": 2
+    },
+    {
+      "bytes": 4478,
+      "challenge": "crypto/frostyy",
+      "files": 2
+    },
+    {
+      "bytes": 4817,
+      "challenge": "crypto/Through_The_Gates",
+      "files": 2
+    },
+    {
+      "bytes": 3726,
+      "challenge": "crypto/Weeping_Trees",
+      "files": 2
+    },
+    {
+      "bytes": 657,
+      "challenge": "dfir/Fl_t",
+      "files": 1
+    },
+    {
+      "bytes": 608,
+      "challenge": "dfir/The_Assailant",
+      "files": 1
+    },
+    {
+      "bytes": 691,
+      "challenge": "dfir/Zero_Hour",
+      "files": 1
+    },
+    {
+      "bytes": 216,
+      "challenge": "hardware/CAN_MEMORY",
+      "files": 1
+    },
+    {
+      "bytes": 758,
+      "challenge": "hardware/Last_Voyage",
+      "files": 1
+    },
+    {
+      "bytes": 12421,
+      "challenge": "hardware/Tempo",
+      "files": 2
+    },
+    {
+      "bytes": 342,
+      "challenge": "miscellaneous/ReportForge",
+      "files": 1
+    },
+    {
+      "bytes": 3757,
+      "challenge": "miscellaneous/The_Waiting_Game",
+      "files": 2
+    },
+    {
+      "bytes": 469,
+      "challenge": "pwn/BitofDAT",
+      "files": 1
+    },
+    {
+      "bytes": 375759,
+      "challenge": "pwn/Elven-Golfing",
+      "files": 2
+    },
+    {
+      "bytes": 9709655,
+      "challenge": "pwn/gasfault",
+      "files": 2
+    },
+    {
+      "bytes": 7075,
+      "challenge": "pwn/Micro_Notes",
+      "files": 2
+    },
+    {
+      "bytes": 376088,
+      "challenge": "pwn/twelv-golfing",
+      "files": 2
+    },
+    {
+      "bytes": 17922,
+      "challenge": "re/dream_away",
+      "files": 2
+    },
+    {
+      "bytes": 191,
+      "challenge": "sanity/Sanity_Check",
+      "files": 1
+    },
+    {
+      "bytes": 9958,
+      "challenge": "web/ironvault",
+      "files": 2
+    },
+    {
+      "bytes": 20873,
+      "challenge": "web/Never_Trust",
+      "files": 2
+    }
+  ],
+  "challenges": 24,
+  "competition": "4-bi0sCTF26",
+  "files": 39,
+  "publishedAt": "2026-12-09T08:27:46Z",
+  "skipped": [],
+  "wave": 1,
+  "written_by": "ctf-archive-bot-admin-console 1.7.0"
+}
