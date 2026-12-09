@@ -14,4 +14,4 @@ Every challenge is a folder at `<category>/<challenge>/`. Its prompt is that fol
 
 ## This wave
 
-Wave 1 - 2026-12-09T08:27:46Z.
+Wave 2 - 2026-12-09T08:27:46Z.
