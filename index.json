@@ -1,7 +1,24 @@
 {
-  "assets": [],
+  "assets": [
+    {
+      "asset_id": 854568488,
+      "name": "el-clasico.tar.gz",
+      "path": "crypto/El_Cl\u00e1sico/el-clasico.tar.gz",
+      "sha256": "1b050b9a4ef5926b627c17865fdce3e43d75cedf6d69c8a50c853479f33f0721",
+      "size": 46348852,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/el-clasico.tar.gz"
+    },
+    {
+      "asset_id": 854568901,
+      "name": "pk.hex",
+      "path": "crypto/El_Cl\u00e1sico/el-clasico/pk.hex",
+      "sha256": "610bb7376b284a1f7f4cb392fb907f1919dcd9013005305d1237efc30bfce0fd",
+      "size": 92725642,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/pk.hex"
+    }
+  ],
   "branch": "3-glacierctf",
-  "bytes": 204557236,
+  "bytes": 280134160,
   "categories": [
     "crypto",
     "misc",
@@ -52,9 +69,9 @@
       "files": 13
     },
     {
-      "bytes": 623,
+      "bytes": 39205067,
       "challenge": "misc/Dabas Sound",
-      "files": 1
+      "files": 2
     },
     {
       "bytes": 934418,
@@ -117,9 +134,9 @@
       "files": 13
     },
     {
-      "bytes": 31233651,
+      "bytes": 67606131,
       "challenge": "pwn/ntfs3rot",
-      "files": 23
+      "files": 24
     },
     {
       "bytes": 56768313,
@@ -169,7 +186,7 @@
   ],
   "challenges": 31,
   "competition": "3-glacierctf26",
-  "files": 269,
+  "files": 271,
   "publishedAt": "2026-12-09T08:15:52Z",
   "skipped": [
     {
@@ -313,6 +330,6 @@
       "reason": "flag"
     }
   ],
-  "wave": 3,
+  "wave": 4,
   "written_by": "handout-publisher 1.7.0"
 }
