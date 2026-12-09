@@ -1,0 +1,21 @@
+schema_version: 1
+project:
+  id: "ctf-dabadaba-saves"
+  name: "CTF Dabadaba Saves"
+  lifecycle: active
+  github: "PoloTheFirst/ctf-dabadaba-saves"
+blueprint:
+  archetype: "data-archive"
+  tier: "public-oss"
+  skills: []
+docs:
+  index: README.md
+  include:
+    - "README.md"
+    - "NOTICE"
+    - ":(glob)docs/*.md"
+  exclude: []
+drift_rules: []
+versions: []
+couplings: []
+links: []
