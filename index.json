@@ -1,20 +1,20 @@
 {
   "assets": [
     {
-      "asset_id": 854568488,
-      "name": "el-clasico.tar.gz",
+      "asset_id": 854591381,
+      "name": "crypto__El_Cl\u00e1sico__el-clasico.tar.gz",
       "path": "crypto/El_Cl\u00e1sico/el-clasico.tar.gz",
       "sha256": "1b050b9a4ef5926b627c17865fdce3e43d75cedf6d69c8a50c853479f33f0721",
       "size": 46348852,
-      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/el-clasico.tar.gz"
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/crypto__El_Clasico__el-clasico.tar.gz"
     },
     {
-      "asset_id": 854568901,
-      "name": "pk.hex",
+      "asset_id": 854592172,
+      "name": "crypto__El_Cl\u00e1sico__el-clasico__pk.hex",
       "path": "crypto/El_Cl\u00e1sico/el-clasico/pk.hex",
       "sha256": "610bb7376b284a1f7f4cb392fb907f1919dcd9013005305d1237efc30bfce0fd",
       "size": 92725642,
-      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/pk.hex"
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-3-glacierctf/crypto__El_Clasico__el-clasico__pk.hex"
     }
   ],
   "branch": "3-glacierctf",
@@ -330,6 +330,6 @@
       "reason": "flag"
     }
   ],
-  "wave": 4,
+  "wave": 5,
   "written_by": "handout-publisher 1.7.0"
 }
