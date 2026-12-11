@@ -1,0 +1,173 @@
+{
+  "assets": [],
+  "branch": "5-nitectf",
+  "bytes": 16292142,
+  "categories": [
+    "artificial intelligence",
+    "binary exploitation",
+    "cryptography",
+    "dfir",
+    "hardware security",
+    "koth",
+    "miscellaneous",
+    "osint",
+    "reverse engineering",
+    "web exploitation",
+    "web3"
+  ],
+  "challenge_files": [
+    {
+      "bytes": 525,
+      "challenge": "artificial intelligence/Mos Espa",
+      "files": 1
+    },
+    {
+      "bytes": 110777,
+      "challenge": "artificial intelligence/The Champion",
+      "files": 2
+    },
+    {
+      "bytes": 11475817,
+      "challenge": "binary exploitation/claudetheftauto",
+      "files": 2
+    },
+    {
+      "bytes": 1072779,
+      "challenge": "binary exploitation/Heavenly Tribulation",
+      "files": 2
+    },
+    {
+      "bytes": 204424,
+      "challenge": "binary exploitation/r37_5ervic3",
+      "files": 2
+    },
+    {
+      "bytes": 1685835,
+      "challenge": "binary exploitation/TinyKnight",
+      "files": 2
+    },
+    {
+      "bytes": 3464,
+      "challenge": "cryptography/ANT Farm",
+      "files": 2
+    },
+    {
+      "bytes": 750411,
+      "challenge": "cryptography/Monolith",
+      "files": 1
+    },
+    {
+      "bytes": 2321,
+      "challenge": "cryptography/One Bit Away",
+      "files": 2
+    },
+    {
+      "bytes": 896138,
+      "challenge": "hardware security/Reindeer",
+      "files": 1
+    },
+    {
+      "bytes": 507,
+      "challenge": "koth/K\u00f6nig.io",
+      "files": 1
+    },
+    {
+      "bytes": 495,
+      "challenge": "miscellaneous/Warmup",
+      "files": 1
+    },
+    {
+      "bytes": 451,
+      "challenge": "osint/Brick by Brick",
+      "files": 1
+    },
+    {
+      "bytes": 429,
+      "challenge": "osint/Cloud Atlas",
+      "files": 1
+    },
+    {
+      "bytes": 437,
+      "challenge": "osint/Golden Leaf",
+      "files": 1
+    },
+    {
+      "bytes": 448,
+      "challenge": "osint/The Place Beyond The Pines",
+      "files": 1
+    },
+    {
+      "bytes": 13247,
+      "challenge": "reverse engineering/Broken Rom",
+      "files": 2
+    },
+    {
+      "bytes": 635,
+      "challenge": "reverse engineering/The Gardens of Babylon II",
+      "files": 1
+    },
+    {
+      "bytes": 927,
+      "challenge": "reverse engineering/Vice City",
+      "files": 1
+    },
+    {
+      "bytes": 25565,
+      "challenge": "web exploitation/Nitely",
+      "files": 2
+    },
+    {
+      "bytes": 14943,
+      "challenge": "web exploitation/OLT",
+      "files": 2
+    },
+    {
+      "bytes": 6797,
+      "challenge": "web exploitation/Silk Road",
+      "files": 2
+    },
+    {
+      "bytes": 18536,
+      "challenge": "web exploitation/Think Outside The Box",
+      "files": 2
+    },
+    {
+      "bytes": 1544,
+      "challenge": "web3/Gas Mirage",
+      "files": 2
+    },
+    {
+      "bytes": 4690,
+      "challenge": "web3/Nitecoin",
+      "files": 2
+    }
+  ],
+  "challenges": 27,
+  "competition": "5-nitectf26",
+  "files": 39,
+  "publishedAt": "2026-12-11T13:28:18Z",
+  "skipped": [
+    {
+      "bytes": 862,
+      "path": "cryptography/Monolith/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1210,
+      "path": "dfir/A Bad Day in Night City/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1705,
+      "path": "dfir/rosetta i/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 773,
+      "path": "hardware security/Reindeer/README.md",
+      "reason": "flag"
+    }
+  ],
+  "wave": 1,
+  "written_by": "handout-publisher 1.9.4"
+}
