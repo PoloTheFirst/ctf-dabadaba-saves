@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | ANT Farm |
 | **Category** | Cryptography |
-| **Point Value** | 368 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

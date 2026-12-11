@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Vice City |
 | **Category** | Reverse Engineering |
-| **Point Value** | 449 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

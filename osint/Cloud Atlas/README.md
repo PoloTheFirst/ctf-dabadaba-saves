@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Cloud Atlas |
 | **Category** | OSINT |
-| **Point Value** | 449 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

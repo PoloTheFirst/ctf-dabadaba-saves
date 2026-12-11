@@ -1,7 +1,7 @@
 {
   "assets": [],
   "branch": "5-nitectf",
-  "bytes": 16292142,
+  "bytes": 16296583,
   "categories": [
     "artificial intelligence",
     "binary exploitation",
@@ -17,27 +17,27 @@
   ],
   "challenge_files": [
     {
-      "bytes": 525,
+      "bytes": 524,
       "challenge": "artificial intelligence/Mos Espa",
       "files": 1
     },
     {
-      "bytes": 110777,
+      "bytes": 110774,
       "challenge": "artificial intelligence/The Champion",
       "files": 2
     },
     {
-      "bytes": 11475817,
+      "bytes": 11475814,
       "challenge": "binary exploitation/claudetheftauto",
       "files": 2
     },
     {
-      "bytes": 1072779,
+      "bytes": 1072777,
       "challenge": "binary exploitation/Heavenly Tribulation",
       "files": 2
     },
     {
-      "bytes": 204424,
+      "bytes": 204421,
       "challenge": "binary exploitation/r37_5ervic3",
       "files": 2
     },
@@ -47,7 +47,7 @@
       "files": 2
     },
     {
-      "bytes": 3464,
+      "bytes": 3461,
       "challenge": "cryptography/ANT Farm",
       "files": 2
     },
@@ -57,13 +57,18 @@
       "files": 1
     },
     {
-      "bytes": 2321,
+      "bytes": 2320,
       "challenge": "cryptography/One Bit Away",
       "files": 2
     },
     {
       "bytes": 896138,
       "challenge": "hardware security/Reindeer",
+      "files": 1
+    },
+    {
+      "bytes": 511,
+      "challenge": "koth/Kothatro",
       "files": 1
     },
     {
@@ -82,12 +87,12 @@
       "files": 1
     },
     {
-      "bytes": 429,
+      "bytes": 428,
       "challenge": "osint/Cloud Atlas",
       "files": 1
     },
     {
-      "bytes": 437,
+      "bytes": 434,
       "challenge": "osint/Golden Leaf",
       "files": 1
     },
@@ -97,7 +102,12 @@
       "files": 1
     },
     {
-      "bytes": 13247,
+      "bytes": 3964,
+      "challenge": "README.md",
+      "files": 1
+    },
+    {
+      "bytes": 13244,
       "challenge": "reverse engineering/Broken Rom",
       "files": 2
     },
@@ -107,12 +117,12 @@
       "files": 1
     },
     {
-      "bytes": 927,
+      "bytes": 924,
       "challenge": "reverse engineering/Vice City",
       "files": 1
     },
     {
-      "bytes": 25565,
+      "bytes": 25562,
       "challenge": "web exploitation/Nitely",
       "files": 2
     },
@@ -132,19 +142,19 @@
       "files": 2
     },
     {
-      "bytes": 1544,
+      "bytes": 1542,
       "challenge": "web3/Gas Mirage",
       "files": 2
     },
     {
-      "bytes": 4690,
+      "bytes": 4687,
       "challenge": "web3/Nitecoin",
       "files": 2
     }
   ],
-  "challenges": 27,
+  "challenges": 28,
   "competition": "5-nitectf26",
-  "files": 39,
+  "files": 41,
   "publishedAt": "2026-12-11T13:28:18Z",
   "skipped": [
     {
@@ -158,16 +168,16 @@
       "reason": "flag"
     },
     {
-      "bytes": 1705,
+      "bytes": 1970,
       "path": "dfir/rosetta i/README.md",
       "reason": "flag"
     },
     {
-      "bytes": 773,
+      "bytes": 772,
       "path": "hardware security/Reindeer/README.md",
       "reason": "flag"
     }
   ],
-  "wave": 1,
+  "wave": 2,
   "written_by": "handout-publisher 1.9.4"
 }

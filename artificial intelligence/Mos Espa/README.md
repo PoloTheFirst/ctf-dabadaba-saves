@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Mos Espa |
 | **Category** | Artificial Intelligence |
-| **Point Value** | 431 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Broken Rom |
 | **Category** | Reverse Engineering |
-| **Point Value** | 100 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

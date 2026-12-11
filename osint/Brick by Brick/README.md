@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Brick by Brick |
 | **Category** | OSINT |
-| **Point Value** | 500 |
+| **Point Value** | 164 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

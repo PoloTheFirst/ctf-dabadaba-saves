@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | One Bit Away |
 | **Category** | Cryptography |
-| **Point Value** | 121 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

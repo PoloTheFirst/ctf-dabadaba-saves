@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Golden Leaf |
 | **Category** | OSINT |
-| **Point Value** | 440 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 
