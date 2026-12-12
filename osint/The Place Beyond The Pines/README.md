@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | The Place Beyond The Pines |
 | **Category** | OSINT |
-| **Point Value** | 334 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

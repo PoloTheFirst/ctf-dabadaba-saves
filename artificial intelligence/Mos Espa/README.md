@@ -6,7 +6,7 @@
 | **Category** | Artificial Intelligence |
 | **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

@@ -1,7 +1,7 @@
 {
   "assets": [],
   "branch": "5-nitectf",
-  "bytes": 16296583,
+  "bytes": 78312075,
   "categories": [
     "artificial intelligence",
     "binary exploitation",
@@ -17,7 +17,12 @@
   ],
   "challenge_files": [
     {
-      "bytes": 524,
+      "bytes": 24155619,
+      "challenge": "artificial intelligence/LLM Lobotomy",
+      "files": 2
+    },
+    {
+      "bytes": 522,
       "challenge": "artificial intelligence/Mos Espa",
       "files": 1
     },
@@ -32,8 +37,28 @@
       "files": 2
     },
     {
-      "bytes": 1072777,
+      "bytes": 1075504,
+      "challenge": "binary exploitation/Field Note",
+      "files": 2
+    },
+    {
+      "bytes": 1072776,
       "challenge": "binary exploitation/Heavenly Tribulation",
+      "files": 2
+    },
+    {
+      "bytes": 17257898,
+      "challenge": "binary exploitation/Just A V8 Chall",
+      "files": 2
+    },
+    {
+      "bytes": 759,
+      "challenge": "binary exploitation/KVyam",
+      "files": 1
+    },
+    {
+      "bytes": 16495684,
+      "challenge": "binary exploitation/OpalFS",
       "files": 2
     },
     {
@@ -42,7 +67,7 @@
       "files": 2
     },
     {
-      "bytes": 1685835,
+      "bytes": 1685832,
       "challenge": "binary exploitation/TinyKnight",
       "files": 2
     },
@@ -57,9 +82,34 @@
       "files": 1
     },
     {
-      "bytes": 2320,
+      "bytes": 1993,
+      "challenge": "cryptography/Once Bitten, Twice Shy",
+      "files": 2
+    },
+    {
+      "bytes": 2318,
       "challenge": "cryptography/One Bit Away",
       "files": 2
+    },
+    {
+      "bytes": 1936,
+      "challenge": "cryptography/Twice Enclosed",
+      "files": 2
+    },
+    {
+      "bytes": 966,
+      "challenge": "dfir/nitecorp",
+      "files": 1
+    },
+    {
+      "bytes": 889,
+      "challenge": "dfir/Ophelia's Easel",
+      "files": 1
+    },
+    {
+      "bytes": 983252,
+      "challenge": "hardware security/RAMd",
+      "files": 1
     },
     {
       "bytes": 896138,
@@ -82,12 +132,17 @@
       "files": 1
     },
     {
-      "bytes": 451,
+      "bytes": 495,
+      "challenge": "osint/Back to The Future",
+      "files": 1
+    },
+    {
+      "bytes": 448,
       "challenge": "osint/Brick by Brick",
       "files": 1
     },
     {
-      "bytes": 428,
+      "bytes": 426,
       "challenge": "osint/Cloud Atlas",
       "files": 1
     },
@@ -97,12 +152,27 @@
       "files": 1
     },
     {
-      "bytes": 448,
+      "bytes": 439,
+      "challenge": "osint/Jimmy Jimmy Aja",
+      "files": 1
+    },
+    {
+      "bytes": 427,
+      "challenge": "osint/Steins;Gate",
+      "files": 1
+    },
+    {
+      "bytes": 447,
       "challenge": "osint/The Place Beyond The Pines",
       "files": 1
     },
     {
-      "bytes": 3964,
+      "bytes": 553,
+      "challenge": "osint/Twin Peaks",
+      "files": 1
+    },
+    {
+      "bytes": 6523,
       "challenge": "README.md",
       "files": 1
     },
@@ -112,7 +182,12 @@
       "files": 2
     },
     {
-      "bytes": 635,
+      "bytes": 414978,
+      "challenge": "reverse engineering/psx-crawler",
+      "files": 2
+    },
+    {
+      "bytes": 634,
       "challenge": "reverse engineering/The Gardens of Babylon II",
       "files": 1
     },
@@ -122,22 +197,32 @@
       "files": 1
     },
     {
+      "bytes": 512,
+      "challenge": "web exploitation/glimpse",
+      "files": 1
+    },
+    {
+      "bytes": 1615540,
+      "challenge": "web exploitation/kawaii-notes",
+      "files": 2
+    },
+    {
       "bytes": 25562,
       "challenge": "web exploitation/Nitely",
       "files": 2
     },
     {
-      "bytes": 14943,
+      "bytes": 14942,
       "challenge": "web exploitation/OLT",
       "files": 2
     },
     {
-      "bytes": 6797,
+      "bytes": 6796,
       "challenge": "web exploitation/Silk Road",
       "files": 2
     },
     {
-      "bytes": 18536,
+      "bytes": 18533,
       "challenge": "web exploitation/Think Outside The Box",
       "files": 2
     },
@@ -147,37 +232,57 @@
       "files": 2
     },
     {
+      "bytes": 5509,
+      "challenge": "web3/Hook's Exchange Service",
+      "files": 2
+    },
+    {
       "bytes": 4687,
       "challenge": "web3/Nitecoin",
       "files": 2
     }
   ],
-  "challenges": 28,
+  "challenges": 48,
   "competition": "5-nitectf26",
-  "files": 41,
+  "files": 68,
   "publishedAt": "2026-12-11T13:28:18Z",
   "skipped": [
     {
-      "bytes": 862,
+      "bytes": 860,
       "path": "cryptography/Monolith/README.md",
       "reason": "flag"
     },
     {
-      "bytes": 1210,
+      "bytes": 1301,
       "path": "dfir/A Bad Day in Night City/README.md",
       "reason": "flag"
     },
     {
-      "bytes": 1970,
+      "bytes": 2038,
       "path": "dfir/rosetta i/README.md",
       "reason": "flag"
     },
     {
-      "bytes": 772,
+      "bytes": 1006,
+      "path": "dfir/rosetta ii/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 1133,
+      "path": "dfir/rosetta iii/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 865,
+      "path": "hardware security/RAMd/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 770,
       "path": "hardware security/Reindeer/README.md",
       "reason": "flag"
     }
   ],
-  "wave": 2,
+  "wave": 3,
   "written_by": "handout-publisher 1.9.4"
 }

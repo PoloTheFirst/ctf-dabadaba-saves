@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | The Gardens of Babylon II |
 | **Category** | Reverse Engineering |
-| **Point Value** | 148 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 
