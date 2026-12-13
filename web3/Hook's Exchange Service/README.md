@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Hook's Exchange Service |
 | **Category** | Web3 |
-| **Point Value** | 200 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Solved |
 

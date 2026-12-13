@@ -1,7 +1,7 @@
 {
   "assets": [],
   "branch": "5-nitectf",
-  "bytes": 78312075,
+  "bytes": 78375483,
   "categories": [
     "artificial intelligence",
     "binary exploitation",
@@ -17,7 +17,7 @@
   ],
   "challenge_files": [
     {
-      "bytes": 24155619,
+      "bytes": 24155595,
       "challenge": "artificial intelligence/LLM Lobotomy",
       "files": 2
     },
@@ -37,7 +37,7 @@
       "files": 2
     },
     {
-      "bytes": 1075504,
+      "bytes": 1075501,
       "challenge": "binary exploitation/Field Note",
       "files": 2
     },
@@ -47,17 +47,22 @@
       "files": 2
     },
     {
-      "bytes": 17257898,
+      "bytes": 605,
+      "challenge": "binary exploitation/I Share Nothing",
+      "files": 1
+    },
+    {
+      "bytes": 17257895,
       "challenge": "binary exploitation/Just A V8 Chall",
       "files": 2
     },
     {
-      "bytes": 759,
+      "bytes": 756,
       "challenge": "binary exploitation/KVyam",
       "files": 1
     },
     {
-      "bytes": 16495684,
+      "bytes": 16495681,
       "challenge": "binary exploitation/OpalFS",
       "files": 2
     },
@@ -82,7 +87,7 @@
       "files": 1
     },
     {
-      "bytes": 1993,
+      "bytes": 1990,
       "challenge": "cryptography/Once Bitten, Twice Shy",
       "files": 2
     },
@@ -97,12 +102,12 @@
       "files": 2
     },
     {
-      "bytes": 966,
+      "bytes": 963,
       "challenge": "dfir/nitecorp",
       "files": 1
     },
     {
-      "bytes": 889,
+      "bytes": 886,
       "challenge": "dfir/Ophelia's Easel",
       "files": 1
     },
@@ -132,7 +137,7 @@
       "files": 1
     },
     {
-      "bytes": 495,
+      "bytes": 492,
       "challenge": "osint/Back to The Future",
       "files": 1
     },
@@ -152,27 +157,37 @@
       "files": 1
     },
     {
-      "bytes": 439,
+      "bytes": 436,
       "challenge": "osint/Jimmy Jimmy Aja",
       "files": 1
     },
     {
-      "bytes": 427,
+      "bytes": 454,
+      "challenge": "osint/Norwegian Woods",
+      "files": 1
+    },
+    {
+      "bytes": 424,
       "challenge": "osint/Steins;Gate",
       "files": 1
     },
     {
-      "bytes": 447,
+      "bytes": 445,
       "challenge": "osint/The Place Beyond The Pines",
       "files": 1
     },
     {
-      "bytes": 553,
+      "bytes": 551,
       "challenge": "osint/Twin Peaks",
       "files": 1
     },
     {
-      "bytes": 6523,
+      "bytes": 408,
+      "challenge": "osint/Welcome Back",
+      "files": 1
+    },
+    {
+      "bytes": 7297,
       "challenge": "README.md",
       "files": 1
     },
@@ -182,7 +197,7 @@
       "files": 2
     },
     {
-      "bytes": 414978,
+      "bytes": 414975,
       "challenge": "reverse engineering/psx-crawler",
       "files": 2
     },
@@ -197,12 +212,12 @@
       "files": 1
     },
     {
-      "bytes": 512,
+      "bytes": 510,
       "challenge": "web exploitation/glimpse",
       "files": 1
     },
     {
-      "bytes": 1615540,
+      "bytes": 1615537,
       "challenge": "web exploitation/kawaii-notes",
       "files": 2
     },
@@ -217,8 +232,18 @@
       "files": 2
     },
     {
+      "bytes": 53909,
+      "challenge": "web exploitation/OMT",
+      "files": 2
+    },
+    {
       "bytes": 6796,
       "challenge": "web exploitation/Silk Road",
+      "files": 2
+    },
+    {
+      "bytes": 6684,
+      "challenge": "web exploitation/Silk Road 2.0",
       "files": 2
     },
     {
@@ -227,12 +252,17 @@
       "files": 2
     },
     {
+      "bytes": 641,
+      "challenge": "web exploitation/Vuelentine",
+      "files": 1
+    },
+    {
       "bytes": 1542,
       "challenge": "web3/Gas Mirage",
       "files": 2
     },
     {
-      "bytes": 5509,
+      "bytes": 5508,
       "challenge": "web3/Hook's Exchange Service",
       "files": 2
     },
@@ -242,9 +272,9 @@
       "files": 2
     }
   ],
-  "challenges": 48,
+  "challenges": 54,
   "competition": "5-nitectf26",
-  "files": 68,
+  "files": 76,
   "publishedAt": "2026-12-11T13:28:18Z",
   "skipped": [
     {
@@ -273,7 +303,7 @@
       "reason": "flag"
     },
     {
-      "bytes": 865,
+      "bytes": 862,
       "path": "hardware security/RAMd/README.md",
       "reason": "flag"
     },
@@ -283,6 +313,6 @@
       "reason": "flag"
     }
   ],
-  "wave": 3,
+  "wave": 4,
   "written_by": "handout-publisher 1.9.4"
 }

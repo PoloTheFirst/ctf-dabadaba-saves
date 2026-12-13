@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Twice Enclosed |
 | **Category** | Cryptography |
-| **Point Value** | 95 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Solved |
 

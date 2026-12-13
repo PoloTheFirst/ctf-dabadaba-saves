@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Steins;Gate |
 | **Category** | OSINT |
-| **Point Value** | 500 |
+| **Point Value** | 64 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

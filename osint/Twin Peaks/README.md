@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Twin Peaks |
 | **Category** | OSINT |
-| **Point Value** | 494 |
+| **Point Value** | 105 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

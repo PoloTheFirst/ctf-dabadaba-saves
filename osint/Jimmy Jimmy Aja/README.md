@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Jimmy Jimmy Aja |
 | **Category** | OSINT |
-| **Point Value** | 500 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

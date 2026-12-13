@@ -1,6 +1,6 @@
 # 5-nitectf26
 
-Challenge material for 5-nitectf26: 48 challenge(s) across artificial intelligence, binary exploitation, cryptography, dfir, hardware security, koth, miscellaneous, osint, reverse engineering, web exploitation, web3, 68 file(s), 74.7 MiB.
+Challenge material for 5-nitectf26: 54 challenge(s) across artificial intelligence, binary exploitation, cryptography, dfir, hardware security, koth, miscellaneous, osint, reverse engineering, web exploitation, web3, 76 file(s), 74.7 MiB.
 
 ## Layout
 
@@ -14,4 +14,4 @@ Every challenge is a folder at `<category>/<challenge>/`. Its prompt is that fol
 
 ## This wave
 
-Wave 3 - 2026-12-11T13:28:18Z.
+Wave 4 - 2026-12-11T13:28:18Z.

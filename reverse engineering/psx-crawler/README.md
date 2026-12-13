@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | psx-crawler |
 | **Category** | Reverse Engineering |
-| **Point Value** | 421 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 
