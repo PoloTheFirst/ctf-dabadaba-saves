@@ -1,0 +1,203 @@
+{
+  "assets": [
+    {
+      "asset_id": 898082692,
+      "name": "warmup__CodeCracker__CodeCracker.tar.gz",
+      "path": "warmup/CodeCracker/CodeCracker.tar.gz",
+      "sha256": "126952b7f13b5a6de2acdf3386c4e81fc44378b878984a642b5695b35cce402f",
+      "size": 124896535,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/warmup__CodeCracker__CodeCracker.tar.gz"
+    }
+  ],
+  "branch": "6-bsides-algiers",
+  "bytes": 24734758,
+  "categories": [
+    "blockchain",
+    "crypto",
+    "forensics",
+    "misc",
+    "pwn",
+    "reverse",
+    "warmup",
+    "web"
+  ],
+  "challenge_files": [
+    {
+      "bytes": 2297,
+      "challenge": "blockchain/The BSides Secret",
+      "files": 2
+    },
+    {
+      "bytes": 1141,
+      "challenge": "crypto/Ad Infinitum",
+      "files": 2
+    },
+    {
+      "bytes": 1115,
+      "challenge": "crypto/Boneh Appetit",
+      "files": 2
+    },
+    {
+      "bytes": 2062,
+      "challenge": "crypto/Gauloises",
+      "files": 2
+    },
+    {
+      "bytes": 2365,
+      "challenge": "crypto/The Rains of Castamere",
+      "files": 2
+    },
+    {
+      "bytes": 907188,
+      "challenge": "forensics/Grand Theft Auto VIIX",
+      "files": 2
+    },
+    {
+      "bytes": 4269,
+      "challenge": "forensics/Policies",
+      "files": 2
+    },
+    {
+      "bytes": 2585919,
+      "challenge": "forensics/untrusted plugin",
+      "files": 2
+    },
+    {
+      "bytes": 16942,
+      "challenge": "forensics/Zippet2",
+      "files": 2
+    },
+    {
+      "bytes": 341,
+      "challenge": "misc/Pivot",
+      "files": 1
+    },
+    {
+      "bytes": 2016,
+      "challenge": "misc/Polyglot",
+      "files": 2
+    },
+    {
+      "bytes": 5099,
+      "challenge": "pwn/NDayResearcher",
+      "files": 2
+    },
+    {
+      "bytes": 4037,
+      "challenge": "pwn/NotFound",
+      "files": 2
+    },
+    {
+      "bytes": 6319,
+      "challenge": "pwn/ReadWriteWhat",
+      "files": 2
+    },
+    {
+      "bytes": 4034,
+      "challenge": "README.md",
+      "files": 1
+    },
+    {
+      "bytes": 6895,
+      "challenge": "reverse/Chained Wordle",
+      "files": 2
+    },
+    {
+      "bytes": 20333073,
+      "challenge": "reverse/Old and Not Reliable",
+      "files": 2
+    },
+    {
+      "bytes": 723,
+      "challenge": "reverse/SignalTa3Bladi",
+      "files": 1
+    },
+    {
+      "bytes": 2130,
+      "challenge": "warmup/Baby ECC",
+      "files": 2
+    },
+    {
+      "bytes": 1460,
+      "challenge": "warmup/Baby RSA",
+      "files": 2
+    },
+    {
+      "bytes": 4464,
+      "challenge": "warmup/BabyBof",
+      "files": 2
+    },
+    {
+      "bytes": 4687,
+      "challenge": "warmup/BabyHeap",
+      "files": 2
+    },
+    {
+      "bytes": 4489,
+      "challenge": "warmup/BabyRet2Win",
+      "files": 2
+    },
+    {
+      "bytes": 1227,
+      "challenge": "warmup/CodeCracker",
+      "files": 1
+    },
+    {
+      "bytes": 889,
+      "challenge": "warmup/LastMission",
+      "files": 1
+    },
+    {
+      "bytes": 507,
+      "challenge": "warmup/mechanical keyboard",
+      "files": 1
+    },
+    {
+      "bytes": 486,
+      "challenge": "warmup/rock paper scammed",
+      "files": 1
+    },
+    {
+      "bytes": 532,
+      "challenge": "warmup/Sanity Check",
+      "files": 1
+    },
+    {
+      "bytes": 671595,
+      "challenge": "warmup/TheEscape",
+      "files": 2
+    },
+    {
+      "bytes": 54269,
+      "challenge": "web/Cursor Parallax",
+      "files": 2
+    },
+    {
+      "bytes": 744,
+      "challenge": "web/Elden Lord\uff1a The Forge",
+      "files": 1
+    },
+    {
+      "bytes": 691,
+      "challenge": "web/Elden Lord\uff1a The Two Halves",
+      "files": 1
+    },
+    {
+      "bytes": 20594,
+      "challenge": "web/LibraryVault",
+      "files": 2
+    },
+    {
+      "bytes": 80159,
+      "challenge": "web/Sing the Access",
+      "files": 2
+    }
+  ],
+  "challenges": 33,
+  "competition": "6-bsides-algiers-2026",
+  "files": 58,
+  "publishedAt": "2026-12-17T22:12:34Z",
+  "skipped": [],
+  "wave": 1,
+  "written_by": "handout-publisher 2.0.4"
+}
