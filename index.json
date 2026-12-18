@@ -18,7 +18,7 @@
     }
   ],
   "branch": "3-glacierctf",
-  "bytes": 280134160,
+  "bytes": 204557236,
   "categories": [
     "crypto",
     "misc",
@@ -69,9 +69,9 @@
       "files": 13
     },
     {
-      "bytes": 39205067,
+      "bytes": 623,
       "challenge": "misc/Dabas Sound",
-      "files": 2
+      "files": 1
     },
     {
       "bytes": 934418,
@@ -134,9 +134,9 @@
       "files": 13
     },
     {
-      "bytes": 67606131,
+      "bytes": 31233651,
       "challenge": "pwn/ntfs3rot",
-      "files": 24
+      "files": 23
     },
     {
       "bytes": 56768313,
@@ -186,7 +186,7 @@
   ],
   "challenges": 31,
   "competition": "3-glacierctf26",
-  "files": 271,
+  "files": 269,
   "publishedAt": "2026-12-09T08:15:52Z",
   "skipped": [
     {
@@ -330,6 +330,6 @@
       "reason": "flag"
     }
   ],
-  "wave": 5,
-  "written_by": "handout-publisher 1.7.0"
+  "wave": 6,
+  "written_by": "handout-publisher 2.0.4"
 }

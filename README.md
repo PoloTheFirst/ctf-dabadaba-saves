@@ -1,6 +1,6 @@
 # 3-glacierctf26
 
-Challenge material for 3-glacierctf26: 31 challenge(s) across crypto, misc, osint, pwn, rev, web, 271 file(s), 267.2 MiB.
+Challenge material for 3-glacierctf26: 31 challenge(s) across crypto, misc, osint, pwn, rev, web, 269 file(s), 195.1 MiB.
 
 ## Layout
 
@@ -21,4 +21,4 @@ File | Bytes | SHA-256 | Download
 
 ## This wave
 
-Wave 5 - 2026-12-09T08:15:52Z.
+Wave 6 - 2026-12-09T08:15:52Z.
