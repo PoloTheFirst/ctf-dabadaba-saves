@@ -1,6 +1,6 @@
-# 4-bi0sCTF26
+# 4-bi0sCTF
 
-Challenge material for 4-bi0sCTF26: 24 challenge(s) across android, blockchain, crypto, dfir, hardware, miscellaneous, pwn, re, sanity, web, 40 file(s), 74.3 MiB.
+Challenge material for 4-bi0sCTF: 24 challenge(s) across android, blockchain, crypto, dfir, hardware, miscellaneous, pwn, re, sanity, web, 39 file(s), 34.6 MiB.
 
 ## Layout
 
@@ -22,4 +22,4 @@ File | Bytes | SHA-256 | Download
 
 ## This wave
 
-Wave 3 - 2026-12-09T08:27:46Z.
+Wave 4 - 2026-12-09T08:27:46Z.

@@ -26,7 +26,7 @@
     }
   ],
   "branch": "4-bi0sCTF",
-  "bytes": 77928145,
+  "bytes": 36273087,
   "categories": [
     "android",
     "blockchain",
@@ -116,9 +116,9 @@
       "files": 2
     },
     {
-      "bytes": 41655527,
+      "bytes": 469,
       "challenge": "pwn/BitofDAT",
-      "files": 2
+      "files": 1
     },
     {
       "bytes": 375759,
@@ -162,10 +162,10 @@
     }
   ],
   "challenges": 24,
-  "competition": "4-bi0sCTF26",
-  "files": 40,
+  "competition": "4-bi0sCTF",
+  "files": 39,
   "publishedAt": "2026-12-09T08:27:46Z",
   "skipped": [],
-  "wave": 3,
-  "written_by": "handout-publisher 1.7.0"
+  "wave": 4,
+  "written_by": "handout-publisher 2.0.4"
 }
