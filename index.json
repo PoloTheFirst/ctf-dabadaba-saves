@@ -1,7 +1,7 @@
 {
   "assets": [],
   "branch": "5-nitectf",
-  "bytes": 78375483,
+  "bytes": 80677868,
   "categories": [
     "artificial intelligence",
     "binary exploitation",
@@ -47,9 +47,9 @@
       "files": 2
     },
     {
-      "bytes": 605,
+      "bytes": 2303002,
       "challenge": "binary exploitation/I Share Nothing",
-      "files": 1
+      "files": 2
     },
     {
       "bytes": 17257895,
@@ -162,7 +162,7 @@
       "files": 1
     },
     {
-      "bytes": 454,
+      "bytes": 452,
       "challenge": "osint/Norwegian Woods",
       "files": 1
     },
@@ -177,7 +177,7 @@
       "files": 1
     },
     {
-      "bytes": 551,
+      "bytes": 550,
       "challenge": "osint/Twin Peaks",
       "files": 1
     },
@@ -187,7 +187,7 @@
       "files": 1
     },
     {
-      "bytes": 7297,
+      "bytes": 7291,
       "challenge": "README.md",
       "files": 1
     },
@@ -252,7 +252,7 @@
       "files": 2
     },
     {
-      "bytes": 641,
+      "bytes": 638,
       "challenge": "web exploitation/Vuelentine",
       "files": 1
     },
@@ -274,7 +274,7 @@
   ],
   "challenges": 54,
   "competition": "5-nitectf26",
-  "files": 76,
+  "files": 77,
   "publishedAt": "2026-12-11T13:28:18Z",
   "skipped": [
     {
@@ -313,6 +313,6 @@
       "reason": "flag"
     }
   ],
-  "wave": 4,
-  "written_by": "handout-publisher 1.9.4"
+  "wave": 5,
+  "written_by": "handout-publisher 2.0.4"
 }

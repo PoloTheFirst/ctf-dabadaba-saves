@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Norwegian Woods |
 | **Category** | OSINT |
-| **Point Value** | 500 |
+| **Point Value** | 231 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

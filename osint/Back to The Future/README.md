@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Back to The Future |
 | **Category** | OSINT |
-| **Point Value** | 91 |
+| **Point Value** | 87 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Solved |
 

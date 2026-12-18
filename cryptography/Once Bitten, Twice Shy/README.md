@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Once Bitten, Twice Shy |
 | **Category** | Cryptography |
-| **Point Value** | 71 |
+| **Point Value** | 66 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Solved |
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Welcome Back |
 | **Category** | OSINT |
-| **Point Value** | 500 |
+| **Point Value** | 473 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 
