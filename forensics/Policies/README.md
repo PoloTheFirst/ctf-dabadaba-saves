@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Policies |
 | **Category** | forensics |
-| **Point Value** | 448 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

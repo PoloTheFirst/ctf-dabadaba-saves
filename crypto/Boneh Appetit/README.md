@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Boneh Appetit |
 | **Category** | crypto |
-| **Point Value** | 498 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

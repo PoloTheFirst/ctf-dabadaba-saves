@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Baby RSA |
 | **Category** | warmup |
-| **Point Value** | 74 |
+| **Point Value** | 50 |
 | **Challenge Type** | standard |
 | **Solved Status** | Solved |
 

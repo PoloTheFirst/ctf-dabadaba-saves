@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Elden Lord: The Two Halves |
 | **Category** | web |
-| **Point Value** | 500 |
+| **Point Value** | 86 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 
@@ -23,6 +23,12 @@
 ```text
 https://web-elden-lord.challenges.bsides.shellmates.club
 ```
+
+## Attachments
+
+| Original Filename | Saved File | Storage | Bytes | SHA-256 |
+| :--- | :--- | :--- | ---: | :--- |
+| `dist.zip` | [`dist.zip`](dist.zip) | Kept as-is | 6931 | `e660d1efcf4cade7ff979494db1dcad16e3ca1b4056ce292e4406292e39a77d7` |
 
 ## External Links
 

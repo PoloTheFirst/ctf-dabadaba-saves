@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Polyglot |
 | **Category** | misc |
-| **Point Value** | 500 |
+| **Point Value** | 50 |
 | **Challenge Type** | docker |
 | **Solved Status** | Unsolved |
 

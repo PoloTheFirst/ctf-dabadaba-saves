@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Sing the Access |
 | **Category** | web |
-| **Point Value** | 492 |
+| **Point Value** | 50 |
 | **Challenge Type** | docker |
 | **Solved Status** | Unsolved |
 

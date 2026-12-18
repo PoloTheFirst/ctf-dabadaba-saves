@@ -1,6 +1,14 @@
 {
   "assets": [
     {
+      "asset_id": 901689551,
+      "name": "forensics__tidb ayayay__tidb-ayayay.zip",
+      "path": "forensics/tidb ayayay/tidb-ayayay.zip",
+      "sha256": "235072526f3d2e47f101e17803ea9cfee37f29078d25eb879e082b7253949d47",
+      "size": 82154769,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/forensics__tidb.ayayay__tidb-ayayay.zip"
+    },
+    {
       "asset_id": 898082692,
       "name": "warmup__CodeCracker__CodeCracker.tar.gz",
       "path": "warmup/CodeCracker/CodeCracker.tar.gz",
@@ -10,7 +18,7 @@
     }
   ],
   "branch": "6-bsides-algiers",
-  "bytes": 24734758,
+  "bytes": 31075099,
   "categories": [
     "blockchain",
     "crypto",
@@ -23,97 +31,167 @@
   ],
   "challenge_files": [
     {
-      "bytes": 2297,
+      "bytes": 2296,
       "challenge": "blockchain/The BSides Secret",
       "files": 2
     },
     {
-      "bytes": 1141,
+      "bytes": 2613,
+      "challenge": "blockchain/The Casbah Wraith",
+      "files": 2
+    },
+    {
+      "bytes": 1138,
       "challenge": "crypto/Ad Infinitum",
       "files": 2
     },
     {
-      "bytes": 1115,
+      "bytes": 1114,
       "challenge": "crypto/Boneh Appetit",
       "files": 2
     },
     {
-      "bytes": 2062,
+      "bytes": 2250,
+      "challenge": "crypto/Camel",
+      "files": 2
+    },
+    {
+      "bytes": 1003,
+      "challenge": "crypto/Four Of A Kind",
+      "files": 2
+    },
+    {
+      "bytes": 2061,
       "challenge": "crypto/Gauloises",
       "files": 2
     },
     {
-      "bytes": 2365,
+      "bytes": 2364,
       "challenge": "crypto/The Rains of Castamere",
       "files": 2
     },
     {
-      "bytes": 907188,
+      "bytes": 1389,
+      "challenge": "crypto/Trails",
+      "files": 2
+    },
+    {
+      "bytes": 1652,
+      "challenge": "crypto/Zucker",
+      "files": 2
+    },
+    {
+      "bytes": 4399274,
+      "challenge": "forensics/anonymous launch",
+      "files": 2
+    },
+    {
+      "bytes": 907187,
       "challenge": "forensics/Grand Theft Auto VIIX",
       "files": 2
     },
     {
-      "bytes": 4269,
+      "bytes": 4266,
       "challenge": "forensics/Policies",
       "files": 2
     },
     {
-      "bytes": 2585919,
+      "bytes": 2585918,
       "challenge": "forensics/untrusted plugin",
       "files": 2
     },
     {
-      "bytes": 16942,
+      "bytes": 16939,
       "challenge": "forensics/Zippet2",
       "files": 2
     },
     {
-      "bytes": 341,
+      "bytes": 189504,
+      "challenge": "misc/Dead Air",
+      "files": 2
+    },
+    {
+      "bytes": 708229,
+      "challenge": "misc/Patchwork",
+      "files": 2
+    },
+    {
+      "bytes": 484,
+      "challenge": "misc/Pickle Forge",
+      "files": 1
+    },
+    {
+      "bytes": 340,
       "challenge": "misc/Pivot",
       "files": 1
     },
     {
-      "bytes": 2016,
+      "bytes": 2015,
       "challenge": "misc/Polyglot",
       "files": 2
     },
     {
-      "bytes": 5099,
+      "bytes": 5023,
+      "challenge": "pwn/64ToWhat",
+      "files": 2
+    },
+    {
+      "bytes": 881356,
+      "challenge": "pwn/FauxPassport",
+      "files": 2
+    },
+    {
+      "bytes": 5098,
       "challenge": "pwn/NDayResearcher",
       "files": 2
     },
     {
-      "bytes": 4037,
+      "bytes": 4036,
       "challenge": "pwn/NotFound",
       "files": 2
     },
     {
-      "bytes": 6319,
+      "bytes": 6318,
       "challenge": "pwn/ReadWriteWhat",
       "files": 2
     },
     {
-      "bytes": 4034,
+      "bytes": 6220,
       "challenge": "README.md",
       "files": 1
     },
     {
-      "bytes": 6895,
+      "bytes": 6894,
       "challenge": "reverse/Chained Wordle",
       "files": 2
     },
     {
-      "bytes": 20333073,
+      "bytes": 7956,
+      "challenge": "reverse/Edge_echo",
+      "files": 2
+    },
+    {
+      "bytes": 20333068,
       "challenge": "reverse/Old and Not Reliable",
       "files": 2
     },
     {
-      "bytes": 723,
+      "bytes": 722,
       "challenge": "reverse/SignalTa3Bladi",
       "files": 1
     },
     {
-      "bytes": 2130,
+      "bytes": 63642,
+      "challenge": "reverse/Space Miner",
+      "files": 2
+    },
+    {
+      "bytes": 10690,
+      "challenge": "reverse/TrickyTricks",
+      "files": 2
+    },
+    {
+      "bytes": 2127,
       "challenge": "warmup/Baby ECC",
       "files": 2
     },
@@ -123,37 +201,37 @@
       "files": 2
     },
     {
-      "bytes": 4464,
+      "bytes": 4463,
       "challenge": "warmup/BabyBof",
       "files": 2
     },
     {
-      "bytes": 4687,
+      "bytes": 4684,
       "challenge": "warmup/BabyHeap",
       "files": 2
     },
     {
-      "bytes": 4489,
+      "bytes": 4488,
       "challenge": "warmup/BabyRet2Win",
       "files": 2
     },
     {
-      "bytes": 1227,
+      "bytes": 1226,
       "challenge": "warmup/CodeCracker",
       "files": 1
     },
     {
-      "bytes": 889,
+      "bytes": 888,
       "challenge": "warmup/LastMission",
       "files": 1
     },
     {
-      "bytes": 507,
+      "bytes": 504,
       "challenge": "warmup/mechanical keyboard",
       "files": 1
     },
     {
-      "bytes": 486,
+      "bytes": 485,
       "challenge": "warmup/rock paper scammed",
       "files": 1
     },
@@ -163,41 +241,67 @@
       "files": 1
     },
     {
-      "bytes": 671595,
+      "bytes": 671594,
       "challenge": "warmup/TheEscape",
       "files": 2
     },
     {
-      "bytes": 54269,
+      "bytes": 54276,
       "challenge": "web/Cursor Parallax",
       "files": 2
     },
     {
-      "bytes": 744,
+      "bytes": 4142,
+      "challenge": "web/Elden Lord\uff1a Messmer the Impaler",
+      "files": 2
+    },
+    {
+      "bytes": 743,
       "challenge": "web/Elden Lord\uff1a The Forge",
       "files": 1
     },
     {
-      "bytes": 691,
-      "challenge": "web/Elden Lord\uff1a The Two Halves",
-      "files": 1
+      "bytes": 6381,
+      "challenge": "web/Elden Lord\uff1a The Hidden Dimension",
+      "files": 2
     },
     {
-      "bytes": 20594,
+      "bytes": 13803,
+      "challenge": "web/Elden Lord\uff1a The Protectors of the Erdtree",
+      "files": 2
+    },
+    {
+      "bytes": 7867,
+      "challenge": "web/Elden Lord\uff1a The Two Halves",
+      "files": 2
+    },
+    {
+      "bytes": 20593,
       "challenge": "web/LibraryVault",
       "files": 2
     },
     {
-      "bytes": 80159,
+      "bytes": 31626,
+      "challenge": "web/Margin Call",
+      "files": 2
+    },
+    {
+      "bytes": 80158,
       "challenge": "web/Sing the Access",
       "files": 2
     }
   ],
-  "challenges": 33,
+  "challenges": 52,
   "competition": "6-bsides-algiers-2026",
-  "files": 58,
+  "files": 94,
   "publishedAt": "2026-12-17T22:12:34Z",
-  "skipped": [],
-  "wave": 1,
+  "skipped": [
+    {
+      "bytes": 1502,
+      "path": "forensics/tidb ayayay/README.md",
+      "reason": "flag"
+    }
+  ],
+  "wave": 2,
   "written_by": "handout-publisher 2.0.4"
 }

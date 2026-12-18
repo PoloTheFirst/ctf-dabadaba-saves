@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | untrusted plugin |
 | **Category** | forensics |
-| **Point Value** | 454 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

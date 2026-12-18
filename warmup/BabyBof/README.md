@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | BabyBof |
 | **Category** | warmup |
-| **Point Value** | 200 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

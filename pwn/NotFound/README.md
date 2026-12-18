@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | NotFound |
 | **Category** | pwn |
-| **Point Value** | 479 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

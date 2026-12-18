@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | mechanical keyboard |
 | **Category** | warmup |
-| **Point Value** | 212 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

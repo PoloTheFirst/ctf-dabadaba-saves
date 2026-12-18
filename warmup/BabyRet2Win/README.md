@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | BabyRet2Win |
 | **Category** | warmup |
-| **Point Value** | 230 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

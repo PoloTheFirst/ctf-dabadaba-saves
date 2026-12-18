@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | LastMission |
 | **Category** | warmup |
-| **Point Value** | 235 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

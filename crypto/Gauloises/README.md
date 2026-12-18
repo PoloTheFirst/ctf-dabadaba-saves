@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Gauloises |
 | **Category** | crypto |
-| **Point Value** | 492 |
+| **Point Value** | 50 |
 | **Challenge Type** | standard |
 | **Solved Status** | Unsolved |
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | NDayResearcher |
 | **Category** | pwn |
-| **Point Value** | 498 |
+| **Point Value** | 50 |
 | **Challenge Type** | docker |
 | **Solved Status** | Unsolved |
 

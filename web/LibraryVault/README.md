@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | LibraryVault |
 | **Category** | web |
-| **Point Value** | 500 |
+| **Point Value** | 50 |
 | **Challenge Type** | docker |
 | **Solved Status** | Unsolved |
 

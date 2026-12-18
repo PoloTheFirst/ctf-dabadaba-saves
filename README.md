@@ -1,6 +1,6 @@
 # 6-bsides-algiers-2026
 
-Challenge material for 6-bsides-algiers-2026: 33 challenge(s) across blockchain, crypto, forensics, misc, pwn, reverse, warmup, web, 58 file(s), 23.6 MiB.
+Challenge material for 6-bsides-algiers-2026: 52 challenge(s) across blockchain, crypto, forensics, misc, pwn, reverse, warmup, web, 94 file(s), 29.6 MiB.
 
 ## Layout
 
@@ -16,8 +16,9 @@ Every challenge is a folder at `<category>/<challenge>/`. Its prompt is that fol
 
 File | Bytes | SHA-256 | Download
 --- | ---: | --- | ---
+`forensics__tidb ayayay__tidb-ayayay.zip` | 78.3 MiB | `235072526f3d2e47f101e17803ea9cfee37f29078d25eb879e082b7253949d47` | [download](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/forensics__tidb.ayayay__tidb-ayayay.zip)
 `warmup__CodeCracker__CodeCracker.tar.gz` | 119.1 MiB | `126952b7f13b5a6de2acdf3386c4e81fc44378b878984a642b5695b35cce402f` | [download](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/warmup__CodeCracker__CodeCracker.tar.gz)
 
 ## This wave
 
-Wave 1 - 2026-12-17T22:12:34Z.
+Wave 2 - 2026-12-17T22:12:34Z.

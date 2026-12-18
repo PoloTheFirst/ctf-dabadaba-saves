@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Grand Theft Auto VIIX |
 | **Category** | forensics |
-| **Point Value** | 465 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

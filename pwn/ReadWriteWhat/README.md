@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | ReadWriteWhat |
 | **Category** | pwn |
-| **Point Value** | 496 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

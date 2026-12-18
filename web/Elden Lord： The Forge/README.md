@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Elden Lord: The Forge |
 | **Category** | web |
-| **Point Value** | 500 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

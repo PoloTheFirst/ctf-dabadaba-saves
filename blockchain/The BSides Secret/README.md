@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | The BSides Secret |
 | **Category** | blockchain |
-| **Point Value** | 500 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

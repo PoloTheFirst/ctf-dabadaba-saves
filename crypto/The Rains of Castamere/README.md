@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | The Rains of Castamere |
 | **Category** | crypto |
-| **Point Value** | 498 |
+| **Point Value** | 50 |
 | **Challenge Type** | standard |
 | **Solved Status** | Unsolved |
 

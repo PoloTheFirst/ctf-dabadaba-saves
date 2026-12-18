@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Baby ECC |
 | **Category** | warmup |
-| **Point Value** | 158 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Old and Not Reliable |
 | **Category** | Reverse |
-| **Point Value** | 486 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 
@@ -16,7 +16,7 @@ caught up with us, and someone seems to be abusing it. Our old reliable code
 isn't reliable any more. Trace the crash and figure out what that image was
 really doing.
 
-**Author:** BSides Algiers
+**Author:** t4k1
 
 ## Attachments
 

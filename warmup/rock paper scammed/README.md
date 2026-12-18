@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | rock paper scammed |
 | **Category** | warmup |
-| **Point Value** | 227 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Solved |
 

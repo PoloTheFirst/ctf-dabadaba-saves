@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Challenge Name** | Zippet2 |
 | **Category** | forensics |
-| **Point Value** | 436 |
+| **Point Value** | 50 |
 | **Challenge Type** | standard |
-| **Solved Status** | Unsolved |
+| **Solved Status** | Solved |
 
 ## Description
 

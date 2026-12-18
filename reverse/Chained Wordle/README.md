@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Chained Wordle |
 | **Category** | Reverse |
-| **Point Value** | 475 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

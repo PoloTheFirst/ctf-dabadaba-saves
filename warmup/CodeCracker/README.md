@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | CodeCracker |
 | **Category** | warmup |
-| **Point Value** | 241 |
+| **Point Value** | 50 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Cursor Parallax |
 | **Category** | web |
-| **Point Value** | 500 |
+| **Point Value** | 105 |
 | **Challenge Type** | dynamic |
 | **Solved Status** | Unsolved |
 
