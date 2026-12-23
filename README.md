@@ -1,7 +1,71 @@
-# ctf-dabadaba-saves
+<p align="center"><img src="docs/ui/ctf-dabadaba-saves.svg" width="92" height="92" alt="Atelier Saves archive disk"></p>
 
-An archive of CTF challenge material and write-ups, kept so a competition can still be
-studied after its site goes away.
+<h1 align="center">CTF Dabadaba Saves</h1>
+
+<p align="center"><strong>Find an event, its handouts and the write-ups that go with them.</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/archive-CTF-80435c" alt="CTF archive">
+  <img src="https://img.shields.io/badge/organization-one_branch_per_event-795244" alt="Organization one branch per event">
+  <img src="https://img.shields.io/badge/format-Markdown_%2B_JSON-826331" alt="Format Markdown + JSON">
+</p>
+
+<p align="center"><a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers"><strong>Handouts</strong></a> · <a href="#explore">Explore</a> · <a href="docs/README.md">Guides</a></p>
+
+## Overview
+
+<table>
+
+<tr>
+<td width="50%" valign="middle">
+
+### Browse a competition
+
+Start with the branch named after the event. The index lists categories and the challenges in each one.
+
+[Event branches →](https://github.com/PoloTheFirst/ctf-dabadaba-saves/branches)
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+**4-bi0sCTF**
+
+`dfir` → `Fl_t` → prompt and attachments
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="middle">
+
+### Check a handout
+
+Small files sit beside the prompt. Larger attachments have a release link recorded in the index.
+
+[Handout releases →](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases)
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+**index.json**
+
+Name · Size · Checksum · Link
+
+</td>
+</tr>
+</table>
+
+## Explore
+
+1. Choose the event branch and open `index.json`.
+2. Follow the category and challenge name to the prompt.
+3. Compare file size and checksum with the index before using a handout.
+
+If a large file is missing from the folder, use its release link in the event index.
+
+## Documentation
+
+[Notice](NOTICE) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md)
 
 ## How it is organised
 
@@ -45,16 +109,11 @@ checksum.
 ### Verify what you downloaded
 
 ```
-sha256sum <file>
+sha256sum FILE
 ```
 
 Compare the result with the `sha256` recorded for that file in the challenge appendix or in
 `index.json`. If they differ, the download was truncated — fetch it again from the release.
-
-## Status
-
-Branches appear one competition at a time as material is archived. The layout above is the
-contract: a path means the same thing in every branch.
 
 ## Licensing, and what this archive does not own
 
