@@ -4,6 +4,8 @@
 
 <p align="center"><a href="../../README.md">CTF Dabadaba Saves</a> · <a href="../README.md">Guides</a> · <a href="../ARCHITECTURE.md">Architecture</a> · <a href="../VERSIONS.md">Versions</a></p>
 
+**Status:** accepted
+
 ## Context
 
 Readers can use the public index without retrieving any competition data. Competition owners may request removal of material at a later date.

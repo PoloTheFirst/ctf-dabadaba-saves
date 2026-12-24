@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "f823d2a57ea2aa45887718091cf80331d3d872914fd8531c38c2cf00e9405dc3",
+  "fingerprint": "46bba864f0f5f53c871e636e5925461030fe619bdb8283dca7a108f597bef97e",
   "files": [
     {
       "version": "current-source",
@@ -170,8 +170,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/adr/0001-record-architecture-decisions.md",
-      "sha256": "ff2e6b7c55a83c66e925f36cfc56493eb83eb38553b543907f4dccaabf08ebce",
-      "bytes": 1037
+      "sha256": "bfca332ecd3377b14ba071e5d98a52b2f92036dd07d708e9761803304b433100",
+      "bytes": 1059
     },
     {
       "version": "current-source",
@@ -290,8 +290,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/plans/INDEX.md",
-      "sha256": "90d10c34cb0caf774db4cb93b41d503f8616fd020cd0d3f4054e2e45977d3038",
-      "bytes": 265
+      "sha256": "cd89c09aaf36e5f1f468ce8ae03fe2dcf4f86e1f9c5b4d2cf656cf157f5c3e2c",
+      "bytes": 370
     },
     {
       "version": "current-source",
