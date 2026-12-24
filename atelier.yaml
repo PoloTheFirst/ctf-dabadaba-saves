@@ -1,21 +1,60 @@
-schema_version: 1
+schema_version: 2
 project:
   id: "ctf-dabadaba-saves"
   name: "CTF Dabadaba Saves"
   lifecycle: active
   github: "PoloTheFirst/ctf-dabadaba-saves"
+  expected_branch: main
+maintenance:
+  profile: atelier-universe
+  cadence: on-demand
+  purpose: ctf
+  release_track: custom
+  docs_synced_version: "1.0.0"
+  standards:
+    backend: python
+    icon: assets/ctf-dabadaba-saves.svg
+    design_system: none
+    agent_surface: harness
+    lint_profile: strict
+  components:
+    - {id: branch-index, surface: content, version_rule: lockstep}
 blueprint:
-  archetype: "data-archive"
+  version: "1.11.0"
+  archetype: "security-ctf-and-educational"
   tier: "public-oss"
-  skills: []
+  skills:
+    - skills/project-blueprint
+governance:
+  adapters: [codex, antigravity, dsh]
+  public_repo: true
+  sync_managed_blocks: true
 docs:
   index: README.md
   include:
     - "README.md"
     - "NOTICE"
+    - "CHANGELOG.md"
+    - "SECURITY.md"
+    - ":(glob)docs/**/*.md"
     - ":(glob)docs/*.md"
   exclude: []
-drift_rules: []
-versions: []
+drift_rules:
+  - id: index-maintenance
+    code:
+      - ":(glob)tools/**/*.py"
+      - ".github/workflows/ci.yml"
+    docs:
+      - "docs/maintainers/WORKFLOW.md"
+    max_commits: 10
+    max_days: 30
+versions:
+  - id: version-name
+    kind: semver
+    file: version.txt
+  - id: version-code
+    kind: bcm_version_code
+    file: version.txt
+    transform: bcm_version_code
 couplings: []
 links: []

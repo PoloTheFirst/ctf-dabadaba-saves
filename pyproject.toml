@@ -1,0 +1,23 @@
+[project]
+name = "ctf-dabadaba-saves-index"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+# The formatter owns line layout and indentation.
+ignore = ["E501", "W191", "E111", "E114", "E117"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+explicit_package_bases = true
+check_untyped_defs = true

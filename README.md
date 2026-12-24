@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/ui/ctf-dabadaba-saves.svg" width="92" height="92" alt="Atelier Saves archive disk"></p>
+<p align="center"><img src="assets/ctf-dabadaba-saves.svg" width="92" height="92" alt="Atelier Saves archive disk"></p>
 
 <h1 align="center">CTF Dabadaba Saves</h1>
 
 <p align="center"><strong>Find an event, its handouts and the write-ups that go with them.</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/archive-CTF-80435c" alt="CTF archive">
+  <img src="https://img.shields.io/badge/index-1.0.0-80435c" alt="Index 1.0.0">
   <img src="https://img.shields.io/badge/organization-one_branch_per_event-795244" alt="Organization one branch per event">
   <img src="https://img.shields.io/badge/format-Markdown_%2B_JSON-826331" alt="Format Markdown + JSON">
 </p>
@@ -65,7 +65,9 @@ If a large file is missing from the folder, use its release link in the event in
 
 ## Documentation
 
-[Notice](NOTICE) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md)
+Index version **1.0.0** covers the catalog and its checks. Each event keeps its own `index.json` and `handouts-<competition>` release. To reproduce a download, record the competition branch, the commit, the release tag and asset name.
+
+[Notice](NOTICE) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md) · [Release notes](CHANGELOG.md)
 
 ## How it is organised
 
@@ -79,7 +81,7 @@ branch:
 | `<category>/<challenge>/` | the handouts that fit in git, beside the prompt |
 | `writeups/writeup-<id>/` | a write-up body as Markdown plus its manifest |
 | `flags.json` | a keyed digest proving a solve was submitted; never a plaintext flag |
-| `assets/` | the repository mark |
+| `assets/` | The [Atelier icon](assets/ctf-dabadaba-saves.svg) and original archive artwork |
 
 A competition branch is named after the event, for example `4-bi0sCTF`, and one challenge
 inside it reads `4-bi0sCTF/dfir/Fl_t/`.
@@ -126,8 +128,8 @@ Compare the result with the `sha256` recorded for that file in the challenge app
   large-attachment appendix described above.
 * A write-up remains the copyright of the player who wrote it and is published here with their
   permission.
-* The repository mark in `assets/` is third-party game art used as a project mark, not licensed
-  by this project.
+* The original `assets/logo-100.webp` and `assets/logo-512.png` are third-party game art.
+  This project does not license those two files.
 
 See `NOTICE` for the boundary and for the removal policy.
 

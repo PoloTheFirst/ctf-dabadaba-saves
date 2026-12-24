@@ -1,18 +1,26 @@
 <h1 align="center">CTF Dabadaba Saves · Release guide</h1>
 
-<p align="center"><a href="../README.md">Home</a> · <a href="README.md">Guides</a></p>
+<p align="center"><a href="../README.md">Home</a> · <a href="README.md">Guides</a> · <a href="VERSIONS.md">Versions</a> · <a href="FILE_INDEX.md">Files</a></p>
 
-## [handouts-6-bsides-algiers](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers)
+[GitHub Latest · handouts-6-bsides-algiers](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers) · [Index 1.0.0](../README.md)
 
-The BSides Algiers handout release contains two large attachments. Each competition has its own branch.
+Reviewed 2026-12-22 (Asia/Hong_Kong).
 
-1. Choose the event branch and open `index.json`.
-2. Follow the category and challenge name to the prompt.
-3. Compare file size and checksum with the index before using a handout.
+## Latest handouts
 
-If a large file is missing from the folder, use its release link in the event index.
+[handouts-6-bsides-algiers](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers) · The BSides Algiers handout release contains two large attachments. Each competition has its own branch.
 
-| Attached file | Bytes |
-| --- | ---: |
-| [`forensics__tidb.ayayay__tidb-ayayay.zip`](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/forensics__tidb.ayayay__tidb-ayayay.zip) | 82,154,769 |
-| [`warmup__CodeCracker__CodeCracker.tar.gz`](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-6-bsides-algiers/warmup__CodeCracker__CodeCracker.tar.gz) | 124,896,535 |
+- forensics__tidb.ayayay__tidb-ayayay.zip (82,154,769 bytes)
+- warmup__CodeCracker__CodeCracker.tar.gz (124,896,535 bytes)
+
+## Index version
+
+1.0.0 (1000000) is the first local candidate for index metadata and validation. Competition materials keep their own branch history.
+
+## Scope
+
+The public index checks use synthetic paths and metadata. Handout tags name competitions and follow a separate release track.
+
+## Next steps
+
+1. Compare the event branch and attachment sizes before opening a handout.

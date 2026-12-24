@@ -1,0 +1,29 @@
+name: Verify archive index
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+      - run: uv pip install --system ruff==0.17.7 mypy==2.4.1 taplo==0.9.3
+      - run: ruff format --check tools tests
+      - run: ruff check tools tests
+      - run: taplo fmt --check pyproject.toml
+      - run: mypy --explicit-package-bases --ignore-missing-imports tools tests
+      - run: python3 tools/version_code.py --check
+      - run: python3 tools/docs/manage.py check
+      - run: uv run --locked --offline python -m unittest discover -s tests -v

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "pinnedRootMarkdown": [],
+  "originals": [
+    {
+      "path": "docs/ATELIER_STATUS.md",
+      "originalPath": "docs/ATELIER_STATUS.md",
+      "version": "current-source",
+      "category": "governance",
+      "kind": "guide",
+      "frozen": false,
+      "sha256": "3a8641f992481ea4b6231c790b1ab9e1b3f4a915ab578ad43b45784227f751d3",
+      "note": "Existing document preserved during BCM migration."
+    }
+  ],
+  "moves": []
+}

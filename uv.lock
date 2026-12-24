@@ -1,0 +1,8 @@
+version = 1
+revision = 5
+requires-python = ">=3.11"
+
+[[package]]
+name = "ctf-dabadaba-saves-index"
+version = "1.0.0"
+source = { virtual = "." }

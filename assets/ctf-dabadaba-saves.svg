@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">CTF Dabadaba Saves · stored flag</title>
+  <rect x="26" y="26" width="460" height="460" rx="109" fill="#482335"/>
+  <path d="M134 115h188l77 76v181q0 25-25 25H138q-25 0-25-25V140q0-25 21-25Z" fill="#80435c"/>
+  <path d="M160 115h140v74q0 12-12 12H172q-12 0-12-12Z" fill="#ffdfac"/>
+  <path d="M250 115h27v60h-27Z" fill="#795244"/>
+  <path d="M156 397V244q0-14 14-14h172q14 0 14 14v153Z" fill="#fffdf9"/>
+  <path d="M212 262v109h15v-43l89-36-89-30Z" fill="#80435c"/>
+</svg>
