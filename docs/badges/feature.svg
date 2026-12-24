@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="32" viewBox="0 0 180 32" role="img" aria-label="One branch per event">
+  <title>One branch per event</title>
+  <rect x=".5" y=".5" width="179" height="31" rx="15.5" fill="#FCDDE6" stroke="#E4AFBF"/>
+  <g fill="none" stroke="#753752" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="11" r="2"/><circle cx="24" cy="11" r="2"/><circle cx="16" cy="21" r="2"/><path d="M16 13v6m8-6v1q0 3-4 3h-4"/></g>
+  <text x="36" y="20.5" fill="#563545" font-family="Outfit, Arial, sans-serif" font-size="12.5" font-weight="600">One branch per event</text>
+</svg>

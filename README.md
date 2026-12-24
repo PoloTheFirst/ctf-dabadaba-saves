@@ -5,9 +5,9 @@
 <p align="center"><strong>Find an event, its handouts and the write-ups that go with them.</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/index-1.0.0-80435c" alt="Index 1.0.0">
-  <img src="https://img.shields.io/badge/organization-one_branch_per_event-795244" alt="Organization one branch per event">
-  <img src="https://img.shields.io/badge/format-Markdown_%2B_JSON-826331" alt="Format Markdown + JSON">
+  <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/version.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/version.svg"><img src="https://img.shields.io/badge/index-1.0.0-563545?style=flat&amp;labelColor=80435c" alt="Index 1.0.0"></picture></a>
+  <a href="#overview"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/feature.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/feature.svg"><img src="https://img.shields.io/badge/One_branch_per_event-fcdde6?style=flat&amp;labelColor=80435c" alt="One branch per event"></picture></a>
+  <a href="#explore"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/platform.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/platform.svg"><img src="https://img.shields.io/badge/Markdown_%2B_JSON-fff1dc?style=flat&amp;labelColor=80435c" alt="Markdown + JSON"></picture></a>
 </p>
 
 <p align="center"><a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers"><strong>Handouts</strong></a> · <a href="#explore">Explore</a> · <a href="docs/README.md">Guides</a></p>
@@ -65,9 +65,9 @@ If a large file is missing from the folder, use its release link in the event in
 
 ## Documentation
 
-Index version **1.0.0** covers the catalog and its checks. Each event keeps its own `index.json` and `handouts-<competition>` release. To reproduce a download, record the competition branch, the commit, the release tag and asset name.
-
 [Notice](NOTICE) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md) · [Release notes](CHANGELOG.md)
+
+Index version **1.0.0** covers the catalog and its checks. Each event keeps its own `index.json` and `handouts-<competition>` release. To reproduce a download, record the competition branch, the commit, the release tag and asset name.
 
 ## How it is organised
 

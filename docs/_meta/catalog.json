@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "46bba864f0f5f53c871e636e5925461030fe619bdb8283dca7a108f597bef97e",
+  "fingerprint": "d62b38fd1501516a01b8710ccb47ce10a7d8804cbb0457b3116eb9c9d7b67eda",
   "files": [
     {
       "version": "current-source",
@@ -89,8 +89,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "README.md",
-      "sha256": "8b6f16fdda95dc3c9af46141dcf07b70e0e7047f56e9abd78a1177537baf654e",
-      "bytes": 5568
+      "sha256": "ffd1bd5143c56b862d0e0556777d506330a93b24e0303cf2b6c9ee0c058a552c",
+      "bytes": 6231
     },
     {
       "version": "current-source",
@@ -200,8 +200,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/README.md",
-      "sha256": "4223fe7377d932ce20a25a00295b9b6caab8a6973723ccfb83fcae53e3298899",
-      "bytes": 956
+      "sha256": "8d0a44c8a81f6263e8036d1da74818445d34203f0b63a080592fce79a1694734",
+      "bytes": 943
     },
     {
       "version": "current-source",

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="32" viewBox="0 0 162 32" role="img" aria-label="Markdown + JSON">
+  <title>Markdown + JSON</title>
+  <rect x=".5" y=".5" width="161" height="31" rx="15.5" fill="#FFF1DC" stroke="#E9C89E"/>
+  <g fill="none" stroke="#80435C" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m16 12-4 4 4 4m8-8 4 4-4 4m-2-11-4 14"/></g>
+  <text x="36" y="20.5" fill="#563545" font-family="Outfit, Arial, sans-serif" font-size="12.5" font-weight="600">Markdown + JSON</text>
+</svg>
