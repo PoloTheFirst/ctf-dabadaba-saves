@@ -1,4 +1,8 @@
-# Version identity
+<p align="center"><img src="../../assets/ctf-dabadaba-saves.svg" width="44" height="44" alt="Atelier Saves archive disk"></p>
+
+<h1 align="center">Version identity</h1>
+
+<p align="center"><a href="../../README.md">CTF Dabadaba Saves</a> · <a href="../README.md">Guides</a> · <a href="README.md">Maintainers</a> · <a href="../STATUS.md">Release guide</a></p>
 
 Keep the release name in `version.txt` or the existing Android source `gradle/android-version.txt`. Use `M.m.p` or `M.m.p-dev.N`, with no leading zeroes. Major accepts 0–2099, minor and patch accept 0–98, and N accepts 1–99.
 

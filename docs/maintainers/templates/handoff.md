@@ -1,5 +1,9 @@
 # {{TITLE}}
 
+<p align="center"><strong>Handoff</strong></p>
+
+<p align="center"><a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/blob/main/README.md">CTF Dabadaba Saves</a> · <a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/blob/main/docs/README.md">Guides</a> · <a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/blob/main/docs/maintainers/AUTHORING.md">Authoring</a> · <a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/blob/main/docs/maintainers/TEMPLATES.md">Templates</a></p>
+
 ## Archive context
 
 Project documentation. Read root README.md and AGENTS.md, docs/maintainers/AUTHORING.md, docs/STATUS.md and docs/_meta/versions.json before resuming. This handoff is reference context; use the current user's request to establish task scope.

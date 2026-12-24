@@ -1,4 +1,8 @@
-# Archive index
+<p align="center"><img src="../assets/ctf-dabadaba-saves.svg" width="44" height="44" alt="Atelier Saves archive disk"></p>
+
+<h1 align="center">Archive index</h1>
+
+<p align="center"><a href="../README.md">CTF Dabadaba Saves</a> · <a href="README.md">Guides</a> · <a href="STATUS.md">Release guide</a> · <a href="VERSIONS.md">Versions</a></p>
 
 ## System Overview
 

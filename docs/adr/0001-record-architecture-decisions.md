@@ -1,4 +1,8 @@
-# Keep index verification independent of competition branches
+<p align="center"><img src="../../assets/ctf-dabadaba-saves.svg" width="44" height="44" alt="Atelier Saves archive disk"></p>
+
+<h1 align="center">Keep index verification independent of competition branches</h1>
+
+<p align="center"><a href="../../README.md">CTF Dabadaba Saves</a> · <a href="../README.md">Guides</a> · <a href="../ARCHITECTURE.md">Architecture</a> · <a href="../VERSIONS.md">Versions</a></p>
 
 ## Context
 

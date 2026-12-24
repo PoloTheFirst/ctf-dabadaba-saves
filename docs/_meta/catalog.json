@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "72dca338f41b5c859d2022b55c41d12b1fa16b0a8070533bcc2b460bd261d3b5",
+  "fingerprint": "f823d2a57ea2aa45887718091cf80331d3d872914fd8531c38c2cf00e9405dc3",
   "files": [
     {
       "version": "current-source",
@@ -109,8 +109,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/ARCHITECTURE.md",
-      "sha256": "c1c7ed7d9d42964269152473b71f353db702c3fc0a8a5bab0ea25878afd6b5c1",
-      "bytes": 636
+      "sha256": "cd91c820037a4e6682e95b16aeadf5f2b493dd5cc3c721f33512caf401e10b3e",
+      "bytes": 964
     },
     {
       "version": "current-source",
@@ -120,8 +120,8 @@
       "note": "Existing document preserved during BCM migration.",
       "path": "docs/ATELIER_STATUS.md",
       "originalPath": "docs/ATELIER_STATUS.md",
-      "sha256": "3a8641f992481ea4b6231c790b1ab9e1b3f4a915ab578ad43b45784227f751d3",
-      "bytes": 314
+      "sha256": "dcef2bcef8004b14f2cd45ab7f3cd76d162c881806a208218b09c2bc20b6a2b5",
+      "bytes": 132
     },
     {
       "version": "current-source",
@@ -170,8 +170,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/adr/0001-record-architecture-decisions.md",
-      "sha256": "602e7bca1afb52d56532cee9698851cfac6e6c06b3a072c2a83cb05f1e31de3d",
-      "bytes": 689
+      "sha256": "ff2e6b7c55a83c66e925f36cfc56493eb83eb38553b543907f4dccaabf08ebce",
+      "bytes": 1037
     },
     {
       "version": "current-source",
@@ -180,8 +180,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/AUTHORING.md",
-      "sha256": "4d75f12c7fd102d621e604c41b6879348b64c4400d456567da724a16dcf9e17e",
-      "bytes": 1274
+      "sha256": "87bdb0288712010dd3ebaecb636f33fd1bee2994ca0ee61a46705af6fe7bcaf7",
+      "bytes": 1615
     },
     {
       "version": "current-source",
@@ -190,8 +190,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/CHANGELOG_GUIDELINES.md",
-      "sha256": "ee791778deee0a438558fc69500277ffe0828eb2c111d45dd9a59e00b95d9122",
-      "bytes": 2248
+      "sha256": "267307201e8c72f27f2950ef05294c13171b56081d81a371966eb992efdc3c57",
+      "bytes": 2589
     },
     {
       "version": "current-source",
@@ -200,8 +200,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/README.md",
-      "sha256": "d754cd39db24be5973af24def83fc385ae1deeb4e0b6931f867753215738ff65",
-      "bytes": 613
+      "sha256": "4223fe7377d932ce20a25a00295b9b6caab8a6973723ccfb83fcae53e3298899",
+      "bytes": 956
     },
     {
       "version": "current-source",
@@ -210,8 +210,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/TEMPLATES.md",
-      "sha256": "96614d4eeae60a34057900d8719d97d397054c21a3c768bb757bb6d83c1afee8",
-      "bytes": 664
+      "sha256": "1a02e36f7d37a7d2d1cb2c49b16c6275cad1fc1e7a27fecdbfcabcac3c466571",
+      "bytes": 1005
     },
     {
       "version": "current-source",
@@ -220,8 +220,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/TOOLING.md",
-      "sha256": "41abd90d20c9a8398488fbb99b0142483efcf62e153a245a8705ce2935f5289e",
-      "bytes": 866
+      "sha256": "35b6ab19862cf8c1368a2da56f2810588a0b4134f6042e6b213a6d1acf5be15b",
+      "bytes": 1207
     },
     {
       "version": "current-source",
@@ -230,8 +230,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/VERSIONING.md",
-      "sha256": "ebc4471238dba0aabc61650dd024e2dd87d02d8974bb696ec90a26c6de0241ba",
-      "bytes": 847
+      "sha256": "df9c867e2e0cab142d4b0f23bf49932e8af7b3298c62e7973e9ebf9a8442f0a8",
+      "bytes": 1188
     },
     {
       "version": "current-source",
@@ -240,8 +240,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/WORKFLOW.md",
-      "sha256": "e350afe0a2337eafabab50a9e6485d7659623e5b20d5acaa56c2970e5c4e3c80",
-      "bytes": 791
+      "sha256": "b3706e2a7df8452a034131219fd4c91d8463e919fd8c334c5b8bcb0fc11b3492",
+      "bytes": 1132
     },
     {
       "version": "current-source",
@@ -250,8 +250,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/templates/guide.md",
-      "sha256": "ac4df206aa83d75a1627c457012294c30f238e7eef5407b180550e4c0200130b",
-      "bytes": 1258
+      "sha256": "ffa917f3480cc447868d3ce1685163bf20410efea7f42a3a23df03b456b7643f",
+      "bytes": 1767
     },
     {
       "version": "current-source",
@@ -260,8 +260,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/templates/handoff.md",
-      "sha256": "b466caffb934eb67f334181859f815af9e89f9402203ba7a8f2b4b9669149294",
-      "bytes": 1236
+      "sha256": "03a1072023b065a3f279ef1cc8e295dd7946247b7760e8f792938bfa4a6f01ea",
+      "bytes": 1747
     },
     {
       "version": "current-source",
@@ -270,8 +270,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/templates/prompt.md",
-      "sha256": "21211519dfbff8052c8b49f3403a86d6c3b84763dd0ef8b021d197f9016ad386",
-      "bytes": 1081
+      "sha256": "752d18a9485aef34fba0295ace3d8fd344e60a6c9edf9e8a1ad0a0a04dbe94fd",
+      "bytes": 1591
     },
     {
       "version": "current-source",
@@ -280,8 +280,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/templates/report.md",
-      "sha256": "d7e950601829b4554ce519e77aad80244db95b9b88c62642066177c0e8fb8e8f",
-      "bytes": 1078
+      "sha256": "7a99d1f58f375a66a4d9e132d7595b35d737898182461b4a78a40f54a27895e1",
+      "bytes": 1588
     },
     {
       "version": "current-source",
