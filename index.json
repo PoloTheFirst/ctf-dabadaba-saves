@@ -7,19 +7,31 @@
       "sha256": "7c2c8e3f89bdb0e6b5bf6a17cffacb32d3396a6d318ada767ae8d5c7a02ff590",
       "size": 269026210,
       "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-8-idkthectf/misc.forensics__entropy__entropy.tar.gz"
+    },
+    {
+      "asset_id": 952516051,
+      "name": "misc\uff0fforensics__Q\u01d0d\u00f2ng Yu\u00e1nsh\u00e9n__qidong-yuanshen-player-handout.zip",
+      "path": "misc\uff0fforensics/Q\u01d0d\u00f2ng Yu\u00e1nsh\u00e9n/qidong-yuanshen-player-handout.zip",
+      "sha256": "be085bcba66d6c13eb7b84d97234cce518d1a4347e2927deda83a9021d8c78f0",
+      "size": 67053812,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-8-idkthectf/misc.forensics__Q.dong.Yuanshen__qidong-yuanshen-player-handout.zip"
     }
   ],
   "branch": "8-idkthectf",
-  "bytes": 62799529,
+  "bytes": 79590054,
   "categories": [
     "boot2root",
     "crypto",
+    "forensics",
+    "hash puzzles",
     "king of the hill",
     "misc",
     "misc\uff0fforensics",
     "osint",
+    "programming",
     "pwn",
     "rev",
+    "uncategorized",
     "web",
     "\uff1f\uff1f\uff1f"
   ],
@@ -30,8 +42,28 @@
       "files": 1
     },
     {
+      "bytes": 262,
+      "challenge": "boot2root/Kernel Fuck",
+      "files": 1
+    },
+    {
+      "bytes": 143667,
+      "challenge": "crypto/blackcatv",
+      "files": 2
+    },
+    {
+      "bytes": 209418,
+      "challenge": "crypto/Cryptofuck",
+      "files": 2
+    },
+    {
       "bytes": 280,
       "challenge": "crypto/Discord",
+      "files": 1
+    },
+    {
+      "bytes": 372,
+      "challenge": "crypto/Discord x Oracle DOUBLE REVENGE",
       "files": 1
     },
     {
@@ -80,8 +112,18 @@
       "files": 2
     },
     {
+      "bytes": 8183,
+      "challenge": "crypto/Oblique",
+      "files": 2
+    },
+    {
       "bytes": 3017,
       "challenge": "crypto/Octs are fun!",
+      "files": 2
+    },
+    {
+      "bytes": 1816,
+      "challenge": "crypto/OTP Reuses Time",
       "files": 2
     },
     {
@@ -92,6 +134,16 @@
     {
       "bytes": 1111,
       "challenge": "crypto/Spartan_Attack",
+      "files": 2
+    },
+    {
+      "bytes": 425,
+      "challenge": "crypto/Stonkfish",
+      "files": 1
+    },
+    {
+      "bytes": 519947,
+      "challenge": "crypto/ternary-ring",
       "files": 2
     },
     {
@@ -115,6 +167,71 @@
       "files": 1
     },
     {
+      "bytes": 950,
+      "challenge": "forensics/JPEG Quantization Seance",
+      "files": 2
+    },
+    {
+      "bytes": 965,
+      "challenge": "hash puzzles/Hash Puzzles 1",
+      "files": 1
+    },
+    {
+      "bytes": 2482,
+      "challenge": "hash puzzles/Hash Puzzles 10",
+      "files": 1
+    },
+    {
+      "bytes": 2318,
+      "challenge": "hash puzzles/Hash Puzzles 11",
+      "files": 1
+    },
+    {
+      "bytes": 2804,
+      "challenge": "hash puzzles/Hash Puzzles 12",
+      "files": 1
+    },
+    {
+      "bytes": 1306,
+      "challenge": "hash puzzles/Hash Puzzles 2",
+      "files": 1
+    },
+    {
+      "bytes": 1106,
+      "challenge": "hash puzzles/Hash Puzzles 3",
+      "files": 1
+    },
+    {
+      "bytes": 1346,
+      "challenge": "hash puzzles/Hash Puzzles 4",
+      "files": 1
+    },
+    {
+      "bytes": 1519,
+      "challenge": "hash puzzles/Hash Puzzles 5",
+      "files": 1
+    },
+    {
+      "bytes": 1553,
+      "challenge": "hash puzzles/Hash Puzzles 6",
+      "files": 1
+    },
+    {
+      "bytes": 1980,
+      "challenge": "hash puzzles/Hash Puzzles 7",
+      "files": 1
+    },
+    {
+      "bytes": 4227,
+      "challenge": "hash puzzles/Hash Puzzles 8",
+      "files": 1
+    },
+    {
+      "bytes": 2513,
+      "challenge": "hash puzzles/Hash Puzzles 9",
+      "files": 1
+    },
+    {
       "bytes": 324867,
       "challenge": "king of the hill/Paper Grid",
       "files": 2
@@ -125,6 +242,11 @@
       "files": 1
     },
     {
+      "bytes": 775,
+      "challenge": "misc/friend of a friend",
+      "files": 1
+    },
+    {
       "bytes": 394,
       "challenge": "misc/Rules",
       "files": 1
@@ -132,6 +254,11 @@
     {
       "bytes": 478,
       "challenge": "misc/Summit Tapes",
+      "files": 1
+    },
+    {
+      "bytes": 413,
+      "challenge": "misc/Summit Tapes II",
       "files": 1
     },
     {
@@ -158,6 +285,21 @@
       "bytes": 29510,
       "challenge": "misc\uff0fforensics/Insanity Check",
       "files": 2
+    },
+    {
+      "bytes": 175727,
+      "challenge": "misc\uff0fforensics/Mahlzeit",
+      "files": 2
+    },
+    {
+      "bytes": 2679,
+      "challenge": "misc\uff0fforensics/Q\u01d0d\u00f2ng Yu\u00e1nsh\u00e9n",
+      "files": 1
+    },
+    {
+      "bytes": 14466053,
+      "challenge": "misc\uff0fforensics/Sleeper",
+      "files": 1
     },
     {
       "bytes": 640,
@@ -225,9 +367,59 @@
       "files": 1
     },
     {
-      "bytes": 737,
+      "bytes": 1766,
+      "challenge": "programming/Bad Ledger",
+      "files": 1
+    },
+    {
+      "bytes": 1250,
+      "challenge": "programming/Dead Reckoning",
+      "files": 1
+    },
+    {
+      "bytes": 17699,
+      "challenge": "programming/Fault Domain",
+      "files": 1
+    },
+    {
+      "bytes": 2013,
+      "challenge": "programming/Garbage Day",
+      "files": 1
+    },
+    {
+      "bytes": 1770,
+      "challenge": "programming/Nighttime Shift",
+      "files": 1
+    },
+    {
+      "bytes": 6352,
+      "challenge": "programming/No Common ground",
+      "files": 1
+    },
+    {
+      "bytes": 1524,
+      "challenge": "programming/String Surgery",
+      "files": 1
+    },
+    {
+      "bytes": 1465,
+      "challenge": "programming/Temporary Friends",
+      "files": 1
+    },
+    {
+      "bytes": 245,
+      "challenge": "pwn/afterimage",
+      "files": 1
+    },
+    {
+      "bytes": 738,
       "challenge": "pwn/Blackglass",
       "files": 1
+    },
+    {
+      "bytes": 5454,
+      "challenge": "pwn/blackroute3",
+      "files": 2
     },
     {
       "bytes": 243,
@@ -240,9 +432,19 @@
       "files": 1
     },
     {
+      "bytes": 13889,
+      "challenge": "pwn/Handle With Care",
+      "files": 2
+    },
+    {
       "bytes": 255,
       "challenge": "pwn/handoff",
       "files": 1
+    },
+    {
+      "bytes": 1564,
+      "challenge": "pwn/Heap Fossil",
+      "files": 2
     },
     {
       "bytes": 1011089,
@@ -250,9 +452,14 @@
       "files": 2
     },
     {
-      "bytes": 306,
+      "bytes": 307,
       "challenge": "pwn/pwn! pwn! pwn!",
       "files": 1
+    },
+    {
+      "bytes": 979983,
+      "challenge": "pwn/Reliquary",
+      "files": 2
     },
     {
       "bytes": 962188,
@@ -265,12 +472,17 @@
       "files": 1
     },
     {
-      "bytes": 7609,
+      "bytes": 553,
+      "challenge": "pwn/TCache Vault",
+      "files": 1
+    },
+    {
+      "bytes": 13426,
       "challenge": "README.md",
       "files": 1
     },
     {
-      "bytes": 5877162,
+      "bytes": 5877163,
       "challenge": "rev/0xFF",
       "files": 2
     },
@@ -290,13 +502,33 @@
       "files": 2
     },
     {
+      "bytes": 1606,
+      "challenge": "rev/poisoned symbol server",
+      "files": 2
+    },
+    {
       "bytes": 10704287,
       "challenge": "rev/Resonance",
       "files": 2
     },
     {
+      "bytes": 149798,
+      "challenge": "rev/RYOIKI TENKAI\uff1a MURY\u014cK\u016aSHO",
+      "files": 2
+    },
+    {
       "bytes": 526,
       "challenge": "rev/SigmaHash",
+      "files": 1
+    },
+    {
+      "bytes": 34709,
+      "challenge": "rev/Worldseed",
+      "files": 2
+    },
+    {
+      "bytes": 313,
+      "challenge": "uncategorized/Feedback Form",
       "files": 1
     },
     {
@@ -320,6 +552,11 @@
       "files": 1
     },
     {
+      "bytes": 7946,
+      "challenge": "web/WARPDRIVE",
+      "files": 2
+    },
+    {
       "bytes": 226,
       "challenge": "\uff1f\uff1f\uff1f/\uff1f\uff1f\uff1f",
       "files": 1
@@ -335,9 +572,9 @@
       "files": 1
     }
   ],
-  "challenges": 61,
+  "challenges": 108,
   "competition": "8-idkthectf-2026",
-  "files": 91,
+  "files": 151,
   "publishedAt": "2026-12-27T00:28:32Z",
   "skipped": [
     {
@@ -351,6 +588,16 @@
       "reason": "flag"
     },
     {
+      "bytes": 295,
+      "path": "misc/Discord Revenge/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 880,
+      "path": "misc\uff0fforensics/Sleeper/README.md",
+      "reason": "flag"
+    },
+    {
       "bytes": 786,
       "path": "osint/fortnite world tour 1/README.md",
       "reason": "flag"
@@ -358,6 +605,11 @@
     {
       "bytes": 726,
       "path": "osint/idkthelake/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 443,
+      "path": "osint/koreaboo/README.md",
       "reason": "flag"
     },
     {
@@ -376,11 +628,11 @@
       "reason": "flag"
     },
     {
-      "bytes": 777,
+      "bytes": 775,
       "path": "osint/Washington/README.md",
       "reason": "flag"
     }
   ],
-  "wave": 2,
-  "written_by": "handout-publisher 2.0.7"
+  "wave": 3,
+  "written_by": "handout-publisher 2.0.8"
 }

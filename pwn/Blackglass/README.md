@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | Blackglass |
 | **Category** | pwn |
-| **Point Value** | 500 |
+| **Point Value** | 1000 |
 | **Challenge Type** | standard |
 | **Author** | Zemi |
 | **Solved Status** | Unsolved |

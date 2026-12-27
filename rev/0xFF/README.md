@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | 0xFF |
 | **Category** | rev |
-| **Point Value** | 400 |
+| **Point Value** | 1000 |
 | **Challenge Type** | standard |
 | **Author** | zemi & yuuu-chan |
 | **Solved Status** | Unsolved |

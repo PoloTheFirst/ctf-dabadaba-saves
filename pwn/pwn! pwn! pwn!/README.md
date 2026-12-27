@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Challenge Name** | pwn! pwn! pwn! |
 | **Category** | pwn |
-| **Point Value** | 500 |
+| **Point Value** | 1001 |
 | **Challenge Type** | application_target |
 | **Solved Status** | Unsolved |
 
