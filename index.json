@@ -1,19 +1,113 @@
 {
-  "assets": [],
+  "assets": [
+    {
+      "asset_id": 949711253,
+      "name": "misc\uff0fforensics__entropy__entropy.tar.gz",
+      "path": "misc\uff0fforensics/entropy/entropy.tar.gz",
+      "sha256": "7c2c8e3f89bdb0e6b5bf6a17cffacb32d3396a6d318ada767ae8d5c7a02ff590",
+      "size": 269026210,
+      "url": "https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/download/handouts-8-idkthectf/misc.forensics__entropy__entropy.tar.gz"
+    }
+  ],
   "branch": "8-idkthectf",
-  "bytes": 5502014,
+  "bytes": 62799529,
   "categories": [
+    "boot2root",
     "crypto",
     "king of the hill",
     "misc",
+    "misc\uff0fforensics",
     "osint",
-    "rev"
+    "pwn",
+    "rev",
+    "web",
+    "\uff1f\uff1f\uff1f"
   ],
   "challenge_files": [
+    {
+      "bytes": 426,
+      "challenge": "boot2root/Cold Storage",
+      "files": 1
+    },
+    {
+      "bytes": 280,
+      "challenge": "crypto/Discord",
+      "files": 1
+    },
+    {
+      "bytes": 753,
+      "challenge": "crypto/esrever",
+      "files": 2
+    },
+    {
+      "bytes": 1216,
+      "challenge": "crypto/FIRE_FIRE",
+      "files": 2
+    },
+    {
+      "bytes": 1223,
+      "challenge": "crypto/First_Cryptanalysis",
+      "files": 2
+    },
+    {
+      "bytes": 8623190,
+      "challenge": "crypto/Hidden Song",
+      "files": 1
+    },
+    {
+      "bytes": 2788,
+      "challenge": "crypto/Infinite Compression",
+      "files": 2
+    },
+    {
+      "bytes": 1345,
+      "challenge": "crypto/Just a Public Key",
+      "files": 2
+    },
+    {
+      "bytes": 793,
+      "challenge": "crypto/Laurel_Wreath",
+      "files": 2
+    },
+    {
+      "bytes": 804,
+      "challenge": "crypto/Layered Feathers",
+      "files": 2
+    },
     {
       "bytes": 1471,
       "challenge": "crypto/Mystical Magic Number",
       "files": 2
+    },
+    {
+      "bytes": 3017,
+      "challenge": "crypto/Octs are fun!",
+      "files": 2
+    },
+    {
+      "bytes": 65758,
+      "challenge": "crypto/Pentimento",
+      "files": 2
+    },
+    {
+      "bytes": 1111,
+      "challenge": "crypto/Spartan_Attack",
+      "files": 2
+    },
+    {
+      "bytes": 10579,
+      "challenge": "crypto/twenty-four bytes",
+      "files": 2
+    },
+    {
+      "bytes": 888,
+      "challenge": "crypto/unlucky sevens",
+      "files": 2
+    },
+    {
+      "bytes": 603,
+      "challenge": "crypto/When the Oracle is Sus",
+      "files": 1
     },
     {
       "bytes": 185641,
@@ -36,21 +130,221 @@
       "files": 1
     },
     {
+      "bytes": 478,
+      "challenge": "misc/Summit Tapes",
+      "files": 1
+    },
+    {
+      "bytes": 1395615,
+      "challenge": "misc\uff0fforensics/CinaaaROokit",
+      "files": 2
+    },
+    {
+      "bytes": 12197571,
+      "challenge": "misc\uff0fforensics/Come on.. not Island Man again!",
+      "files": 2
+    },
+    {
+      "bytes": 832,
+      "challenge": "misc\uff0fforensics/entropy",
+      "files": 1
+    },
+    {
+      "bytes": 1108143,
+      "challenge": "misc\uff0fforensics/Huh\uff1f Huh!",
+      "files": 2
+    },
+    {
+      "bytes": 29510,
+      "challenge": "misc\uff0fforensics/Insanity Check",
+      "files": 2
+    },
+    {
+      "bytes": 640,
+      "challenge": "misc\uff0fforensics/The fastest runner receives the crown",
+      "files": 1
+    },
+    {
+      "bytes": 519,
+      "challenge": "misc\uff0fforensics/The Grass is not Green",
+      "files": 1
+    },
+    {
+      "bytes": 700,
+      "challenge": "osint/Devilishly Delicious",
+      "files": 1
+    },
+    {
       "bytes": 1206284,
       "challenge": "osint/fortnite world tour 1",
+      "files": 1
+    },
+    {
+      "bytes": 360,
+      "challenge": "osint/I solved my own chall",
+      "files": 1
+    },
+    {
+      "bytes": 413660,
+      "challenge": "osint/idkthelake",
+      "files": 1
+    },
+    {
+      "bytes": 746835,
+      "challenge": "osint/Last Minute Exam Cram!",
+      "files": 1
+    },
+    {
+      "bytes": 573190,
+      "challenge": "osint/Ocean Source Intelligence",
+      "files": 1
+    },
+    {
+      "bytes": 1256261,
+      "challenge": "osint/Overhead",
+      "files": 2
+    },
+    {
+      "bytes": 8633412,
+      "challenge": "osint/Planes and tanks",
+      "files": 2
+    },
+    {
+      "bytes": 2837923,
+      "challenge": "osint/Pottuh",
+      "files": 2
+    },
+    {
+      "bytes": 566244,
+      "challenge": "osint/Sanity Check",
       "files": 1
     },
     {
       "bytes": 3783042,
       "challenge": "osint/Washington",
       "files": 1
+    },
+    {
+      "bytes": 737,
+      "challenge": "pwn/Blackglass",
+      "files": 1
+    },
+    {
+      "bytes": 243,
+      "challenge": "pwn/chainbreak",
+      "files": 1
+    },
+    {
+      "bytes": 258,
+      "challenge": "pwn/Dead Air",
+      "files": 1
+    },
+    {
+      "bytes": 255,
+      "challenge": "pwn/handoff",
+      "files": 1
+    },
+    {
+      "bytes": 1011089,
+      "challenge": "pwn/No_More_Crashes",
+      "files": 2
+    },
+    {
+      "bytes": 306,
+      "challenge": "pwn/pwn! pwn! pwn!",
+      "files": 1
+    },
+    {
+      "bytes": 962188,
+      "challenge": "pwn/Ry\u014diki Tenkai\uff1a Link Start!",
+      "files": 2
+    },
+    {
+      "bytes": 273,
+      "challenge": "pwn/Second Draft",
+      "files": 1
+    },
+    {
+      "bytes": 7609,
+      "challenge": "README.md",
+      "files": 1
+    },
+    {
+      "bytes": 5877162,
+      "challenge": "rev/0xFF",
+      "files": 2
+    },
+    {
+      "bytes": 19920,
+      "challenge": "rev/Ghost Machine",
+      "files": 2
+    },
+    {
+      "bytes": 185540,
+      "challenge": "rev/M1cro$oft",
+      "files": 2
+    },
+    {
+      "bytes": 3501,
+      "challenge": "rev/optimization0",
+      "files": 2
+    },
+    {
+      "bytes": 10704287,
+      "challenge": "rev/Resonance",
+      "files": 2
+    },
+    {
+      "bytes": 526,
+      "challenge": "rev/SigmaHash",
+      "files": 1
+    },
+    {
+      "bytes": 529,
+      "challenge": "web/Annoying Notes",
+      "files": 1
+    },
+    {
+      "bytes": 44619,
+      "challenge": "web/Relic Duel 1",
+      "files": 2
+    },
+    {
+      "bytes": 715,
+      "challenge": "web/Rogue Rojo",
+      "files": 1
+    },
+    {
+      "bytes": 413,
+      "challenge": "web/Stale Cookies",
+      "files": 1
+    },
+    {
+      "bytes": 226,
+      "challenge": "\uff1f\uff1f\uff1f/\uff1f\uff1f\uff1f",
+      "files": 1
+    },
+    {
+      "bytes": 226,
+      "challenge": "\uff1f\uff1f\uff1f/\uff1f\uff1f\uff1f_97",
+      "files": 1
+    },
+    {
+      "bytes": 226,
+      "challenge": "\uff1f\uff1f\uff1f/\uff1f\uff1f\uff1f_98",
+      "files": 1
     }
   ],
-  "challenges": 8,
+  "challenges": 61,
   "competition": "8-idkthectf-2026",
-  "files": 9,
+  "files": 91,
   "publishedAt": "2026-12-27T00:28:32Z",
   "skipped": [
+    {
+      "bytes": 1137,
+      "path": "crypto/Hidden Song/README.md",
+      "reason": "flag"
+    },
     {
       "bytes": 601,
       "path": "crypto/\ud83d\ude0b/README.md",
@@ -62,11 +356,31 @@
       "reason": "flag"
     },
     {
+      "bytes": 726,
+      "path": "osint/idkthelake/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 739,
+      "path": "osint/Last Minute Exam Cram!/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 774,
+      "path": "osint/Ocean Source Intelligence/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 612,
+      "path": "osint/Sanity Check/README.md",
+      "reason": "flag"
+    },
+    {
       "bytes": 777,
       "path": "osint/Washington/README.md",
       "reason": "flag"
     }
   ],
-  "wave": 1,
-  "written_by": "handout-publisher 2.0.6-dev.1"
+  "wave": 2,
+  "written_by": "handout-publisher 2.0.7"
 }
