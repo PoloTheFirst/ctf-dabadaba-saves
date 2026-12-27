@@ -1,0 +1,72 @@
+{
+  "assets": [],
+  "branch": "8-idkthectf",
+  "bytes": 5502014,
+  "categories": [
+    "crypto",
+    "king of the hill",
+    "misc",
+    "osint",
+    "rev"
+  ],
+  "challenge_files": [
+    {
+      "bytes": 1471,
+      "challenge": "crypto/Mystical Magic Number",
+      "files": 2
+    },
+    {
+      "bytes": 185641,
+      "challenge": "crypto/\ud83d\ude0b",
+      "files": 1
+    },
+    {
+      "bytes": 324867,
+      "challenge": "king of the hill/Paper Grid",
+      "files": 2
+    },
+    {
+      "bytes": 315,
+      "challenge": "misc/Easy Math",
+      "files": 1
+    },
+    {
+      "bytes": 394,
+      "challenge": "misc/Rules",
+      "files": 1
+    },
+    {
+      "bytes": 1206284,
+      "challenge": "osint/fortnite world tour 1",
+      "files": 1
+    },
+    {
+      "bytes": 3783042,
+      "challenge": "osint/Washington",
+      "files": 1
+    }
+  ],
+  "challenges": 8,
+  "competition": "8-idkthectf-2026",
+  "files": 9,
+  "publishedAt": "2026-12-27T00:28:32Z",
+  "skipped": [
+    {
+      "bytes": 601,
+      "path": "crypto/\ud83d\ude0b/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 786,
+      "path": "osint/fortnite world tour 1/README.md",
+      "reason": "flag"
+    },
+    {
+      "bytes": 777,
+      "path": "osint/Washington/README.md",
+      "reason": "flag"
+    }
+  ],
+  "wave": 1,
+  "written_by": "handout-publisher 2.0.6-dev.1"
+}

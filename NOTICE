@@ -1,0 +1,30 @@
+ctf-dabadaba-saves
+================
+
+This repository mirrors material for archival study. The licences here
+(CC0 1.0 for the index, manifests, layout and README; MIT for scripts) apply
+only to what this project produces.
+
+The following are NOT covered by those licences and remain the property of
+their respective rights holders:
+
+1. Challenge prompts, handouts and attachments, which belong to the CTF
+   organisers. Copyright exceptions for archiving and study are relied on for
+   their inclusion; nothing here grants rights to redistribute them for other
+   purposes.
+2. Write-up text, which remains the copyright of the player who wrote it and is
+   published here with that author's permission.
+3. The repository mark in assets/logo-100.webp and assets/logo-512.png, which is
+   third-party game art used as a project mark for an unofficial, non-commercial
+   archive.
+
+The archive contains no plaintext flags: only keyed digests that cannot be
+reversed or brute-forced offline.
+
+Removal policy
+--------------
+
+An organiser or an author may request that a challenge, an attachment or a
+write-up be withdrawn. Contact the repository owner (github.com/PoloTheFirst)
+or open an issue; the material is removed from the branch and from packages
+built afterwards, without needing to justify the request.
