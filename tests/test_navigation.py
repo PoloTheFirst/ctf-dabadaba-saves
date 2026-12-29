@@ -1,5 +1,6 @@
 """Exercise branch navigation with local names only. No archive access is needed."""
 
+import json
 import re
 import unittest
 from pathlib import Path
@@ -20,6 +21,10 @@ class NavigationTests(unittest.TestCase):
         page = (ROOT / "README.md").read_text()
         version = (ROOT / "version.txt").read_text().strip()
         self.assertIn(f"Index version **{version}**", page)
+        tag = json.loads((ROOT / "docs/_meta/status.json").read_text())["releaseTag"]
+        self.assertTrue(tag.startswith("handouts-"))
+        self.assertIn(f"/releases/tag/{tag}", page)
+        self.assertNotIn(f"/releases/tag/v{version}", page)
         self.assertIn("handouts-<competition>", page)
         self.assertIn("index.json", page)
         self.assertIn("release_track: custom", (ROOT / "atelier.yaml").read_text())

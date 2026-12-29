@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../README.md">Home</a> · <a href="README.md">Guides</a> · <a href="STATUS.md">Release guide</a> · <a href="FILE_INDEX.md">Files</a></p>
 
-[GitHub Latest · handouts-6-bsides-algiers](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers) · [Index 1.0.0](../README.md)
+[GitHub Latest · handouts-8-idkthectf](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-8-idkthectf) · [Index 1.0.0](../README.md)
 
 | Identity | Code | Authorable | Evidence |
 |---|---|---|---|

@@ -1,14 +1,14 @@
 {
-  "reviewedOn": "2026-12-22",
+  "reviewedOn": "2026-12-30",
   "timeZone": "Asia/Hong_Kong",
   "facts": [
     {
       "subject": "Latest handouts",
-      "value": "[handouts-6-bsides-algiers](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers) · The BSides Algiers handout release contains two large attachments. Each competition has its own branch.\n\n- forensics__tidb.ayayay__tidb-ayayay.zip (82,154,769 bytes)\n- warmup__CodeCracker__CodeCracker.tar.gz (124,896,535 bytes)"
+      "value": "[handouts-8-idkthectf](https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-8-idkthectf) · The IDKTheCTF handout release contains two large attachments. Each competition has its own branch.\n\n- misc.forensics__entropy__entropy.tar.gz (269,026,210 bytes)\n- misc.forensics__Q.dong.Yuanshen__qidong-yuanshen-player-handout.zip (67,053,812 bytes)"
     },
     {
       "subject": "Index version",
-      "value": "1.0.0 (1000000) is the first local candidate for index metadata and validation. Competition materials keep their own branch history."
+      "value": "Index 1.0.0 (1000000) identifies the archive metadata and verification tools. Published handout releases use competition names and keep their own history."
     },
     {
       "subject": "Scope",
@@ -18,5 +18,5 @@
   "nextSteps": [
     "Compare the event branch and attachment sizes before opening a handout."
   ],
-  "releaseTag": "handouts-6-bsides-algiers"
+  "releaseTag": "handouts-8-idkthectf"
 }

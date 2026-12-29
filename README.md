@@ -10,7 +10,7 @@
   <a href="#explore"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/platform.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/platform.svg"><img src="https://img.shields.io/badge/Markdown_%2B_JSON-fff1dc?style=flat&amp;labelColor=80435c" alt="Markdown + JSON"></picture></a>
 </p>
 
-<p align="center"><a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-6-bsides-algiers"><strong>Handouts</strong></a> · <a href="#explore">Explore</a> · <a href="docs/README.md">Guides</a></p>
+<p align="center"><a href="https://github.com/PoloTheFirst/ctf-dabadaba-saves/releases/tag/handouts-8-idkthectf"><strong>Handouts</strong></a> · <a href="#explore">Explore</a> · <a href="docs/README.md">Guides</a></p>
 
 ## Overview
 
